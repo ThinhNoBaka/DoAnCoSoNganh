@@ -1,0 +1,113 @@
+{
+ "anh": "test\\query_drone\\002256\\H80.JPG",
+ "do_cao_m": 80,
+ "mo_hinh": {
+  "nhanh_hoc_sau": "ViT-B-224 + LPN (block=2) + DBA",
+  "nhanh_hinh_hoc": "SegFormer-B2 + Lebesgue đa đỉnh 9 lưới + f_decay + nhất quán tịnh tiến"
+ },
+ "tham_so": {
+  "R_m": 8.5368,
+  "T1": 0.05,
+  "T2": 0.08,
+  "w_geom": 0.4
+ },
+ "gps_that": {
+  "vi_tri": "002256",
+  "kinh_do": 120.33542972222222,
+  "vi_do": 30.324272222222223
+ },
+ "so_dinh_an_toan_UAV": 6,
+ "co_the_tia_som_DBA": true,
+ "ket_qua_DBA": {
+  "cach": "Chỉ DBA (ViT-B + DBA Top-1)",
+  "vi_tri": "002256",
+  "kinh_do": 120.3354297,
+  "vi_do": 30.3242722,
+  "sai_so_m": 0.0,
+  "dung": true
+ },
+ "ket_qua_hai_nhanh": {
+  "cach": "Softmax đa lưới (T1=0.05, T2=0.08, w=0.40)",
+  "vi_tri": "002256",
+  "kinh_do": 120.3354297,
+  "vi_do": 30.3242722,
+  "sai_so_m": 0.0,
+  "dung": true
+ },
+ "top5": [
+  {
+   "hang": 1,
+   "vi_tri": "002256",
+   "kinh_do": 120.3354297,
+   "vi_do": 30.3242722,
+   "cos": 0.9452,
+   "d_mean9": 0.1994,
+   "p_DBA": 0.9641,
+   "p_hinh_hoc": 0.5176,
+   "P_tong": 0.7855,
+   "cach_vi_tri_dung_m": 0.0,
+   "la_vi_tri_dung": true
+  },
+  {
+   "hang": 2,
+   "vi_tri": "000096",
+   "kinh_do": 120.3886503,
+   "vi_do": 30.3232344,
+   "cos": 0.7608,
+   "d_mean9": 0.3799,
+   "p_DBA": 0.0242,
+   "p_hinh_hoc": 0.0542,
+   "P_tong": 0.0362,
+   "cach_vi_tri_dung_m": 5109.5,
+   "la_vi_tri_dung": false
+  },
+  {
+   "hang": 3,
+   "vi_tri": "002257",
+   "kinh_do": 120.3356299,
+   "vi_do": 30.3242714,
+   "cos": 0.7204,
+   "d_mean9": 0.2352,
+   "p_DBA": 0.0107,
+   "p_hinh_hoc": 0.3309,
+   "P_tong": 0.1388,
+   "cach_vi_tri_dung_m": 19.2,
+   "la_vi_tri_dung": false
+  },
+  {
+   "hang": 4,
+   "vi_tri": "000095",
+   "kinh_do": 120.3888573,
+   "vi_do": 30.323234,
+   "cos": 0.5779,
+   "d_mean9": 0.3813,
+   "p_DBA": 0.0006,
+   "p_hinh_hoc": 0.0533,
+   "P_tong": 0.0217,
+   "cach_vi_tri_dung_m": 5129.4,
+   "la_vi_tri_dung": false
+  },
+  {
+   "hang": 5,
+   "vi_tri": "001800",
+   "kinh_do": 120.3909358,
+   "vi_do": 30.3197296,
+   "cos": 0.5501,
+   "d_mean9": 0.3965,
+   "p_DBA": 0.0004,
+   "p_hinh_hoc": 0.044,
+   "P_tong": 0.0178,
+   "cach_vi_tri_dung_m": 5351.6,
+   "la_vi_tri_dung": false
+  }
+ ],
+ "thoi_gian_ms": {
+  "1_embedding_ms": 19296.2,
+  "2_tim_kiem_ms": 11.1,
+  "3_mask_UAV_ms": 1059.7,
+  "4_W_UAV_ms": 482.2,
+  "5_W_ve_tinh_va_so_khop_ms": 944.0,
+  "tong_ms": 21793.2
+ },
+ "cos_embedding_voi_file_mat": 1.0
+}

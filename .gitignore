@@ -1,0 +1,30 @@
+﻿# Moi truong & cache Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+chay_tat_ca_log.txt
+
+# Du lieu & trong so lon
+01_du_lieu/DATASET/train/
+01_du_lieu/DATASET/test/
+02_nhanh_hoc_sau/mo_hinh/net_119.zip
+02_nhanh_hoc_sau/mo_hinh/net_119.pth
+02_nhanh_hoc_sau/ket_qua/pytorch_result_1.mat
+03_nhanh_hinh_hoc/2_mask/2_chung_cat_segformer/results.zip
+03_nhanh_hinh_hoc/2_mask/2_chung_cat_segformer/teacher_masks.zip
+03_nhanh_hinh_hoc/2_mask/2_chung_cat_segformer/segformer_distill/model.safetensors
+03_nhanh_hinh_hoc/3_descriptor/cache_mask/
+04_kiem_thu/ket_qua/dac_trung_nhom_3/
+
+# File tam LaTeX
+05_bao_cao/**/*.aux
+05_bao_cao/**/*.lof
+05_bao_cao/**/*.log
+05_bao_cao/**/*.lot
+05_bao_cao/**/*.out
+05_bao_cao/**/*.synctex.gz
+05_bao_cao/**/*.toc
+05_bao_cao/**/*.fls
+05_bao_cao/**/*.fdb_latexmk

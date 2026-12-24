@@ -1,0 +1,7 @@
+{
+  "cau_hinh": "n=5,k=5",
+  "N_r": 5,
+  "N_theta": 32,
+  "cach_chon": "co dinh truoc khi chay: n=5, k=5 (luoi min nhat trong Table 2 va Hinh 4 cua bai bao)",
+  "mo_ta": "SegFormer-B2 + nhieu dinh B(x*, R) subset Omega + f_decay + FLANN + nhat quan vi tri dt (eps=5.0m)"
+}

@@ -1,0 +1,516 @@
+/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[2026-12-12 05:27:11,639][INFO] Epoch 0/119
+[2026-12-12 05:27:11,639][INFO] --------------------------------------------------
+Namespace(gpu_ids='0', name='vitb_lpn_b2_bs32_seed666', data_dir='/kaggle/input/datasets/netvoych1k/denseuav/DenseUAV/train', num_worker=2, batchsize=32, pad=0, h=224, w=224, rr='uav', ra='satellite', re='satellite', cj='no', erasing_p=0.3, warm_epoch=0, lr=0.01, DA=False, droprate=0.5, autocast=True, block=2, cls_loss='CELoss', feature_loss='WeightedSoftTripletLoss', kl_loss='KLLoss', sample_num=1, num_epochs=120, num_bottleneck=512, load_from='no', backbone='ViTB-224', head='LPN', head_pool='avg')
+[<datasets.queryDataset.RotateAndCrop object at 0x78dc951dd7f0>, Resize(size=(224, 224), interpolation=bicubic, max_size=None, antialias=True), Pad(padding=0, fill=0, padding_mode=edge), RandomHorizontalFlip(p=0.5), ToTensor(), Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])]
+[Resize(size=(224, 224), interpolation=bicubic, max_size=None, antialias=True), Pad(padding=0, fill=0, padding_mode=edge), RandomHorizontalFlip(p=0.5), RandomAffine(degrees=[-180.0, 180.0]), <datasets.queryDataset.RandomErasing object at 0x78dc951de3c0>, ToTensor(), Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])]
+[2026-12-12 05:28:15,040][INFO] Loss: 16.0426 Cls_Loss:15.3398 KL_Loss:0.0028 Triplet_Loss 0.7029 Satellite_Acc: 0.0001  Drone_Acc: 0.0000 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:28:15,040][INFO] Training complete in 1m 3s
+[2026-12-12 05:28:15,040][INFO] Epoch 1/119
+[2026-12-12 05:28:15,041][INFO] --------------------------------------------------
+[2026-12-12 05:29:19,930][INFO] Loss: 15.1876 Cls_Loss:14.5527 KL_Loss:0.0113 Triplet_Loss 0.6236 Satellite_Acc: 0.0158  Drone_Acc: 0.0259 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:29:19,931][INFO] Training complete in 1m 5s
+[2026-12-12 05:29:19,931][INFO] Epoch 2/119
+[2026-12-12 05:29:19,931][INFO] --------------------------------------------------
+[2026-12-12 05:31:33,607][INFO] Loss: 13.9815 Cls_Loss:13.3679 KL_Loss:0.0268 Triplet_Loss 0.5876 Satellite_Acc: 0.0358  Drone_Acc: 0.0539 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:31:33,607][INFO] Training complete in 2m 14s
+[2026-12-12 05:31:33,607][INFO] Epoch 3/119
+[2026-12-12 05:31:33,608][INFO] --------------------------------------------------
+[2026-12-12 05:33:28,958][INFO] Loss: 12.7436 Cls_Loss:12.1395 KL_Loss:0.0486 Triplet_Loss 0.5553 Satellite_Acc: 0.0609  Drone_Acc: 0.0889 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:33:28,959][INFO] Training complete in 1m 55s
+[2026-12-12 05:33:28,959][INFO] Epoch 4/119
+[2026-12-12 05:33:28,959][INFO] --------------------------------------------------
+[2026-12-12 05:35:12,023][INFO] Loss: 11.5665 Cls_Loss:10.9492 KL_Loss:0.0772 Triplet_Loss 0.5407 Satellite_Acc: 0.0823  Drone_Acc: 0.1254 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:35:12,024][INFO] Training complete in 1m 43s
+[2026-12-12 05:35:12,024][INFO] Epoch 5/119
+[2026-12-12 05:35:12,024][INFO] --------------------------------------------------
+[2026-12-12 05:36:48,023][INFO] Loss: 10.4458 Cls_Loss:9.8158 KL_Loss:0.1071 Triplet_Loss 0.5227 Satellite_Acc: 0.1113  Drone_Acc: 0.1684 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:36:48,024][INFO] Training complete in 1m 36s
+[2026-12-12 05:36:48,024][INFO] Epoch 6/119
+[2026-12-12 05:36:48,024][INFO] --------------------------------------------------
+[2026-12-12 05:38:13,514][INFO] Loss: 9.4172 Cls_Loss:8.7630 KL_Loss:0.1464 Triplet_Loss 0.5078 Satellite_Acc: 0.1565  Drone_Acc: 0.2101 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:38:13,515][INFO] Training complete in 1m 25s
+[2026-12-12 05:38:13,515][INFO] Epoch 7/119
+[2026-12-12 05:38:13,515][INFO] --------------------------------------------------
+[2026-12-12 05:39:35,368][INFO] Loss: 8.4779 Cls_Loss:7.7899 KL_Loss:0.1866 Triplet_Loss 0.5009 Satellite_Acc: 0.1952  Drone_Acc: 0.2834 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:39:35,369][INFO] Training complete in 1m 22s
+[2026-12-12 05:39:35,369][INFO] Epoch 8/119
+[2026-12-12 05:39:35,369][INFO] --------------------------------------------------
+[2026-12-12 05:40:53,400][INFO] Loss: 7.5943 Cls_Loss:6.8831 KL_Loss:0.2230 Triplet_Loss 0.4883 Satellite_Acc: 0.2600  Drone_Acc: 0.3422 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:40:53,401][INFO] Training complete in 1m 18s
+[2026-12-12 05:40:53,401][INFO] Epoch 9/119
+[2026-12-12 05:40:53,401][INFO] --------------------------------------------------
+[2026-12-12 05:42:10,484][INFO] Loss: 6.8266 Cls_Loss:6.0807 KL_Loss:0.2623 Triplet_Loss 0.4835 Satellite_Acc: 0.3227  Drone_Acc: 0.4289 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:42:10,484][INFO] Training complete in 1m 17s
+[2026-12-12 05:42:10,484][INFO] Epoch 10/119
+[2026-12-12 05:42:10,485][INFO] --------------------------------------------------
+[2026-12-12 05:43:25,197][INFO] Loss: 6.1835 Cls_Loss:5.4024 KL_Loss:0.3045 Triplet_Loss 0.4765 Satellite_Acc: 0.3737  Drone_Acc: 0.4786 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:43:25,197][INFO] Training complete in 1m 15s
+[2026-12-12 05:43:25,197][INFO] Epoch 11/119
+[2026-12-12 05:43:25,197][INFO] --------------------------------------------------
+[2026-12-12 05:44:39,623][INFO] Loss: 5.5928 Cls_Loss:4.7841 KL_Loss:0.3361 Triplet_Loss 0.4725 Satellite_Acc: 0.4317  Drone_Acc: 0.5434 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:44:39,624][INFO] Training complete in 1m 14s
+[2026-12-12 05:44:39,624][INFO] Epoch 12/119
+[2026-12-12 05:44:39,624][INFO] --------------------------------------------------
+[2026-12-12 05:45:50,972][INFO] Loss: 5.0889 Cls_Loss:4.2667 KL_Loss:0.3547 Triplet_Loss 0.4676 Satellite_Acc: 0.4889  Drone_Acc: 0.5963 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:45:50,972][INFO] Training complete in 1m 11s
+[2026-12-12 05:45:50,972][INFO] Epoch 13/119
+[2026-12-12 05:45:50,973][INFO] --------------------------------------------------
+[2026-12-12 05:47:01,672][INFO] Loss: 4.6289 Cls_Loss:3.7945 KL_Loss:0.3738 Triplet_Loss 0.4606 Satellite_Acc: 0.5397  Drone_Acc: 0.6494 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:47:01,673][INFO] Training complete in 1m 11s
+[2026-12-12 05:47:01,673][INFO] Epoch 14/119
+[2026-12-12 05:47:01,673][INFO] --------------------------------------------------
+[2026-12-12 05:48:12,018][INFO] Loss: 4.2870 Cls_Loss:3.4250 KL_Loss:0.3989 Triplet_Loss 0.4631 Satellite_Acc: 0.5830  Drone_Acc: 0.7007 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:48:12,019][INFO] Training complete in 1m 10s
+[2026-12-12 05:48:12,019][INFO] Epoch 15/119
+[2026-12-12 05:48:12,019][INFO] --------------------------------------------------
+[2026-12-12 05:49:20,741][INFO] Loss: 4.0299 Cls_Loss:3.1336 KL_Loss:0.4291 Triplet_Loss 0.4673 Satellite_Acc: 0.6126  Drone_Acc: 0.7329 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:49:20,742][INFO] Training complete in 1m 9s
+[2026-12-12 05:49:20,742][INFO] Epoch 16/119
+[2026-12-12 05:49:20,742][INFO] --------------------------------------------------
+[2026-12-12 05:50:28,217][INFO] Loss: 3.7046 Cls_Loss:2.8185 KL_Loss:0.4261 Triplet_Loss 0.4600 Satellite_Acc: 0.6566  Drone_Acc: 0.7609 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:50:28,218][INFO] Training complete in 1m 7s
+[2026-12-12 05:50:28,218][INFO] Epoch 17/119
+[2026-12-12 05:50:28,218][INFO] --------------------------------------------------
+[2026-12-12 05:51:34,505][INFO] Loss: 3.4539 Cls_Loss:2.5594 KL_Loss:0.4350 Triplet_Loss 0.4596 Satellite_Acc: 0.6937  Drone_Acc: 0.7924 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:51:34,506][INFO] Training complete in 1m 6s
+[2026-12-12 05:51:34,506][INFO] Epoch 18/119
+[2026-12-12 05:51:34,506][INFO] --------------------------------------------------
+[2026-12-12 05:52:41,621][INFO] Loss: 3.2107 Cls_Loss:2.3222 KL_Loss:0.4329 Triplet_Loss 0.4555 Satellite_Acc: 0.7199  Drone_Acc: 0.8199 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:52:41,621][INFO] Training complete in 1m 7s
+[2026-12-12 05:52:41,621][INFO] Epoch 19/119
+[2026-12-12 05:52:41,621][INFO] --------------------------------------------------
+[2026-12-12 05:53:48,378][INFO] Loss: 3.0711 Cls_Loss:2.1657 KL_Loss:0.4458 Triplet_Loss 0.4599 Satellite_Acc: 0.7388  Drone_Acc: 0.8295 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:53:48,379][INFO] Training complete in 1m 7s
+[2026-12-12 05:53:48,379][INFO] Epoch 20/119
+[2026-12-12 05:53:48,379][INFO] --------------------------------------------------
+[2026-12-12 05:54:52,997][INFO] Loss: 2.8517 Cls_Loss:1.9652 KL_Loss:0.4315 Triplet_Loss 0.4551 Satellite_Acc: 0.7691  Drone_Acc: 0.8546 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:54:52,998][INFO] Training complete in 1m 5s
+[2026-12-12 05:54:52,998][INFO] Epoch 21/119
+[2026-12-12 05:54:52,998][INFO] --------------------------------------------------
+[2026-12-12 05:55:58,587][INFO] Loss: 2.7469 Cls_Loss:1.8415 KL_Loss:0.4501 Triplet_Loss 0.4551 Satellite_Acc: 0.7762  Drone_Acc: 0.8669 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:55:58,588][INFO] Training complete in 1m 6s
+[2026-12-12 05:55:58,588][INFO] Epoch 22/119
+[2026-12-12 05:55:58,588][INFO] --------------------------------------------------
+[2026-12-12 05:57:03,745][INFO] Loss: 2.5613 Cls_Loss:1.6755 KL_Loss:0.4312 Triplet_Loss 0.4545 Satellite_Acc: 0.7988  Drone_Acc: 0.8790 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:57:03,746][INFO] Training complete in 1m 5s
+[2026-12-12 05:57:03,746][INFO] Epoch 23/119
+[2026-12-12 05:57:03,746][INFO] --------------------------------------------------
+[2026-12-12 05:58:07,984][INFO] Loss: 2.4455 Cls_Loss:1.5556 KL_Loss:0.4317 Triplet_Loss 0.4581 Satellite_Acc: 0.8237  Drone_Acc: 0.8952 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:58:07,985][INFO] Training complete in 1m 4s
+[2026-12-12 05:58:07,985][INFO] Epoch 24/119
+[2026-12-12 05:58:07,985][INFO] --------------------------------------------------
+[2026-12-12 05:59:12,831][INFO] Loss: 2.3278 Cls_Loss:1.4443 KL_Loss:0.4287 Triplet_Loss 0.4547 Satellite_Acc: 0.8360  Drone_Acc: 0.9081 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 05:59:12,832][INFO] Training complete in 1m 5s
+[2026-12-12 05:59:12,832][INFO] Epoch 25/119
+[2026-12-12 05:59:12,832][INFO] --------------------------------------------------
+[2026-12-12 06:00:17,499][INFO] Loss: 2.1788 Cls_Loss:1.3323 KL_Loss:0.3942 Triplet_Loss 0.4522 Satellite_Acc: 0.8487  Drone_Acc: 0.9137 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:00:17,499][INFO] Training complete in 1m 5s
+[2026-12-12 06:00:17,499][INFO] Epoch 26/119
+[2026-12-12 06:00:17,499][INFO] --------------------------------------------------
+[2026-12-12 06:01:22,674][INFO] Loss: 2.0896 Cls_Loss:1.2455 KL_Loss:0.3939 Triplet_Loss 0.4503 Satellite_Acc: 0.8545  Drone_Acc: 0.9198 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:01:22,675][INFO] Training complete in 1m 5s
+[2026-12-12 06:01:22,675][INFO] Epoch 27/119
+[2026-12-12 06:01:22,675][INFO] --------------------------------------------------
+[2026-12-12 06:02:27,186][INFO] Loss: 2.0122 Cls_Loss:1.1638 KL_Loss:0.3986 Triplet_Loss 0.4499 Satellite_Acc: 0.8729  Drone_Acc: 0.9277 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:02:27,187][INFO] Training complete in 1m 5s
+[2026-12-12 06:02:27,187][INFO] Epoch 28/119
+[2026-12-12 06:02:27,187][INFO] --------------------------------------------------
+[2026-12-12 06:03:31,812][INFO] Loss: 2.0378 Cls_Loss:1.1629 KL_Loss:0.4204 Triplet_Loss 0.4546 Satellite_Acc: 0.8626  Drone_Acc: 0.9298 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:03:31,812][INFO] Training complete in 1m 5s
+[2026-12-12 06:03:31,812][INFO] Epoch 29/119
+[2026-12-12 06:03:31,812][INFO] --------------------------------------------------
+[2026-12-12 06:04:36,882][INFO] Loss: 1.9060 Cls_Loss:1.0612 KL_Loss:0.3881 Triplet_Loss 0.4567 Satellite_Acc: 0.8781  Drone_Acc: 0.9356 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:04:36,882][INFO] Training complete in 1m 5s
+[2026-12-12 06:04:36,882][INFO] Epoch 30/119
+[2026-12-12 06:04:36,882][INFO] --------------------------------------------------
+[2026-12-12 06:05:40,736][INFO] Loss: 1.8296 Cls_Loss:0.9994 KL_Loss:0.3761 Triplet_Loss 0.4542 Satellite_Acc: 0.8910  Drone_Acc: 0.9396 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:05:40,736][INFO] Training complete in 1m 4s
+[2026-12-12 06:05:40,736][INFO] Epoch 31/119
+[2026-12-12 06:05:40,736][INFO] --------------------------------------------------
+[2026-12-12 06:06:45,411][INFO] Loss: 1.7869 Cls_Loss:0.9569 KL_Loss:0.3761 Triplet_Loss 0.4539 Satellite_Acc: 0.8871  Drone_Acc: 0.9453 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:06:45,412][INFO] Training complete in 1m 5s
+[2026-12-12 06:06:45,412][INFO] Epoch 32/119
+[2026-12-12 06:06:45,412][INFO] --------------------------------------------------
+[2026-12-12 06:07:50,069][INFO] Loss: 1.7448 Cls_Loss:0.9152 KL_Loss:0.3773 Triplet_Loss 0.4524 Satellite_Acc: 0.9003  Drone_Acc: 0.9416 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:07:50,070][INFO] Training complete in 1m 5s
+[2026-12-12 06:07:50,070][INFO] Epoch 33/119
+[2026-12-12 06:07:50,070][INFO] --------------------------------------------------
+[2026-12-12 06:08:54,294][INFO] Loss: 1.7209 Cls_Loss:0.8866 KL_Loss:0.3791 Triplet_Loss 0.4553 Satellite_Acc: 0.8951  Drone_Acc: 0.9552 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:08:54,294][INFO] Training complete in 1m 4s
+[2026-12-12 06:08:54,294][INFO] Epoch 34/119
+[2026-12-12 06:08:54,294][INFO] --------------------------------------------------
+[2026-12-12 06:09:58,438][INFO] Loss: 1.6333 Cls_Loss:0.8278 KL_Loss:0.3521 Triplet_Loss 0.4533 Satellite_Acc: 0.9060  Drone_Acc: 0.9527 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:09:58,439][INFO] Training complete in 1m 4s
+[2026-12-12 06:09:58,439][INFO] Epoch 35/119
+[2026-12-12 06:09:58,439][INFO] --------------------------------------------------
+[2026-12-12 06:11:02,427][INFO] Loss: 1.5794 Cls_Loss:0.7844 KL_Loss:0.3450 Triplet_Loss 0.4499 Satellite_Acc: 0.9044  Drone_Acc: 0.9574 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:11:02,428][INFO] Training complete in 1m 4s
+[2026-12-12 06:11:02,428][INFO] Epoch 36/119
+[2026-12-12 06:11:02,428][INFO] --------------------------------------------------
+[2026-12-12 06:12:07,390][INFO] Loss: 1.5413 Cls_Loss:0.7521 KL_Loss:0.3388 Triplet_Loss 0.4504 Satellite_Acc: 0.9112  Drone_Acc: 0.9625 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:12:07,390][INFO] Training complete in 1m 5s
+[2026-12-12 06:12:07,391][INFO] Epoch 37/119
+[2026-12-12 06:12:07,391][INFO] --------------------------------------------------
+[2026-12-12 06:13:10,996][INFO] Loss: 1.5195 Cls_Loss:0.7272 KL_Loss:0.3385 Triplet_Loss 0.4538 Satellite_Acc: 0.9164  Drone_Acc: 0.9641 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:13:10,997][INFO] Training complete in 1m 4s
+[2026-12-12 06:13:10,997][INFO] Epoch 38/119
+[2026-12-12 06:13:10,997][INFO] --------------------------------------------------
+[2026-12-12 06:14:14,217][INFO] Loss: 1.4461 Cls_Loss:0.6805 KL_Loss:0.3191 Triplet_Loss 0.4466 Satellite_Acc: 0.9217  Drone_Acc: 0.9662 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:14:14,217][INFO] Training complete in 1m 3s
+[2026-12-12 06:14:14,218][INFO] Epoch 39/119
+[2026-12-12 06:14:14,218][INFO] --------------------------------------------------
+[2026-12-12 06:15:19,387][INFO] Loss: 1.4481 Cls_Loss:0.6718 KL_Loss:0.3285 Triplet_Loss 0.4479 Satellite_Acc: 0.9221  Drone_Acc: 0.9673 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:15:19,387][INFO] Training complete in 1m 5s
+[2026-12-12 06:15:19,387][INFO] Epoch 40/119
+[2026-12-12 06:15:19,388][INFO] --------------------------------------------------
+[2026-12-12 06:16:24,757][INFO] Loss: 1.4184 Cls_Loss:0.6466 KL_Loss:0.3230 Triplet_Loss 0.4489 Satellite_Acc: 0.9245  Drone_Acc: 0.9671 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:16:24,758][INFO] Training complete in 1m 5s
+[2026-12-12 06:16:24,758][INFO] Epoch 41/119
+[2026-12-12 06:16:24,758][INFO] --------------------------------------------------
+[2026-12-12 06:17:29,876][INFO] Loss: 1.3747 Cls_Loss:0.6144 KL_Loss:0.3135 Triplet_Loss 0.4468 Satellite_Acc: 0.9300  Drone_Acc: 0.9676 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:17:29,877][INFO] Training complete in 1m 5s
+[2026-12-12 06:17:29,877][INFO] Epoch 42/119
+[2026-12-12 06:17:29,877][INFO] --------------------------------------------------
+[2026-12-12 06:18:34,416][INFO] Loss: 1.4000 Cls_Loss:0.6295 KL_Loss:0.3232 Triplet_Loss 0.4472 Satellite_Acc: 0.9279  Drone_Acc: 0.9681 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:18:34,417][INFO] Training complete in 1m 5s
+[2026-12-12 06:18:34,417][INFO] Epoch 43/119
+[2026-12-12 06:18:34,417][INFO] --------------------------------------------------
+[2026-12-12 06:19:38,303][INFO] Loss: 1.3324 Cls_Loss:0.5814 KL_Loss:0.3064 Triplet_Loss 0.4446 Satellite_Acc: 0.9311  Drone_Acc: 0.9715 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:19:38,303][INFO] Training complete in 1m 4s
+[2026-12-12 06:19:38,303][INFO] Epoch 44/119
+[2026-12-12 06:19:38,303][INFO] --------------------------------------------------
+[2026-12-12 06:20:42,190][INFO] Loss: 1.3854 Cls_Loss:0.6082 KL_Loss:0.3246 Triplet_Loss 0.4525 Satellite_Acc: 0.9223  Drone_Acc: 0.9696 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:20:42,191][INFO] Training complete in 1m 4s
+[2026-12-12 06:20:42,191][INFO] Epoch 45/119
+[2026-12-12 06:20:42,191][INFO] --------------------------------------------------
+[2026-12-12 06:21:47,040][INFO] Loss: 1.3320 Cls_Loss:0.5738 KL_Loss:0.3106 Triplet_Loss 0.4476 Satellite_Acc: 0.9294  Drone_Acc: 0.9728 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:21:47,041][INFO] Training complete in 1m 5s
+[2026-12-12 06:21:47,041][INFO] Epoch 46/119
+[2026-12-12 06:21:47,041][INFO] --------------------------------------------------
+[2026-12-12 06:22:50,958][INFO] Loss: 1.2975 Cls_Loss:0.5511 KL_Loss:0.2993 Triplet_Loss 0.4471 Satellite_Acc: 0.9320  Drone_Acc: 0.9730 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:22:50,959][INFO] Training complete in 1m 4s
+[2026-12-12 06:22:50,959][INFO] Epoch 47/119
+[2026-12-12 06:22:50,959][INFO] --------------------------------------------------
+[2026-12-12 06:23:55,129][INFO] Loss: 1.2738 Cls_Loss:0.5321 KL_Loss:0.2927 Triplet_Loss 0.4490 Satellite_Acc: 0.9384  Drone_Acc: 0.9761 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:23:55,129][INFO] Training complete in 1m 4s
+[2026-12-12 06:23:55,129][INFO] Epoch 48/119
+[2026-12-12 06:23:55,129][INFO] --------------------------------------------------
+[2026-12-12 06:24:59,146][INFO] Loss: 1.2905 Cls_Loss:0.5371 KL_Loss:0.3047 Triplet_Loss 0.4488 Satellite_Acc: 0.9360  Drone_Acc: 0.9724 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:24:59,146][INFO] Training complete in 1m 4s
+[2026-12-12 06:24:59,147][INFO] Epoch 49/119
+[2026-12-12 06:24:59,147][INFO] --------------------------------------------------
+[2026-12-12 06:26:03,648][INFO] Loss: 1.2080 Cls_Loss:0.4894 KL_Loss:0.2755 Triplet_Loss 0.4431 Satellite_Acc: 0.9419  Drone_Acc: 0.9770 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:26:03,648][INFO] Training complete in 1m 5s
+[2026-12-12 06:26:03,648][INFO] Epoch 50/119
+[2026-12-12 06:26:03,648][INFO] --------------------------------------------------
+[2026-12-12 06:27:06,530][INFO] Loss: 1.1651 Cls_Loss:0.4605 KL_Loss:0.2626 Triplet_Loss 0.4419 Satellite_Acc: 0.9474  Drone_Acc: 0.9736 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:27:06,531][INFO] Training complete in 1m 3s
+[2026-12-12 06:27:06,531][INFO] Epoch 51/119
+[2026-12-12 06:27:06,531][INFO] --------------------------------------------------
+[2026-12-12 06:28:11,459][INFO] Loss: 1.1462 Cls_Loss:0.4476 KL_Loss:0.2615 Triplet_Loss 0.4372 Satellite_Acc: 0.9474  Drone_Acc: 0.9778 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:28:11,459][INFO] Training complete in 1m 5s
+[2026-12-12 06:28:11,459][INFO] Epoch 52/119
+[2026-12-12 06:28:11,459][INFO] --------------------------------------------------
+[2026-12-12 06:29:15,664][INFO] Loss: 1.1358 Cls_Loss:0.4408 KL_Loss:0.2548 Triplet_Loss 0.4403 Satellite_Acc: 0.9499  Drone_Acc: 0.9770 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:29:15,664][INFO] Training complete in 1m 4s
+[2026-12-12 06:29:15,665][INFO] Epoch 53/119
+[2026-12-12 06:29:15,665][INFO] --------------------------------------------------
+[2026-12-12 06:30:19,778][INFO] Loss: 1.1729 Cls_Loss:0.4659 KL_Loss:0.2660 Triplet_Loss 0.4410 Satellite_Acc: 0.9436  Drone_Acc: 0.9777 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:30:19,778][INFO] Training complete in 1m 4s
+[2026-12-12 06:30:19,779][INFO] Epoch 54/119
+[2026-12-12 06:30:19,779][INFO] --------------------------------------------------
+[2026-12-12 06:31:23,217][INFO] Loss: 1.1321 Cls_Loss:0.4359 KL_Loss:0.2548 Triplet_Loss 0.4413 Satellite_Acc: 0.9515  Drone_Acc: 0.9749 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:31:23,218][INFO] Training complete in 1m 3s
+[2026-12-12 06:31:23,218][INFO] Epoch 55/119
+[2026-12-12 06:31:23,218][INFO] --------------------------------------------------
+[2026-12-12 06:32:27,437][INFO] Loss: 1.0914 Cls_Loss:0.4119 KL_Loss:0.2414 Triplet_Loss 0.4380 Satellite_Acc: 0.9543  Drone_Acc: 0.9767 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:32:27,438][INFO] Training complete in 1m 4s
+[2026-12-12 06:32:27,438][INFO] Epoch 56/119
+[2026-12-12 06:32:27,438][INFO] --------------------------------------------------
+[2026-12-12 06:33:30,577][INFO] Loss: 1.1171 Cls_Loss:0.4260 KL_Loss:0.2512 Triplet_Loss 0.4399 Satellite_Acc: 0.9459  Drone_Acc: 0.9777 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:33:30,578][INFO] Training complete in 1m 3s
+[2026-12-12 06:33:30,578][INFO] Epoch 57/119
+[2026-12-12 06:33:30,578][INFO] --------------------------------------------------
+[2026-12-12 06:34:33,706][INFO] Loss: 1.1352 Cls_Loss:0.4383 KL_Loss:0.2556 Triplet_Loss 0.4412 Satellite_Acc: 0.9480  Drone_Acc: 0.9756 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:34:33,706][INFO] Training complete in 1m 3s
+[2026-12-12 06:34:33,707][INFO] Epoch 58/119
+[2026-12-12 06:34:33,707][INFO] --------------------------------------------------
+[2026-12-12 06:35:37,792][INFO] Loss: 1.1234 Cls_Loss:0.4312 KL_Loss:0.2512 Triplet_Loss 0.4410 Satellite_Acc: 0.9441  Drone_Acc: 0.9789 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:35:37,793][INFO] Training complete in 1m 4s
+[2026-12-12 06:35:37,793][INFO] Epoch 59/119
+[2026-12-12 06:35:37,793][INFO] --------------------------------------------------
+[2026-12-12 06:36:40,530][INFO] Loss: 1.1345 Cls_Loss:0.4267 KL_Loss:0.2658 Triplet_Loss 0.4420 Satellite_Acc: 0.9474  Drone_Acc: 0.9771 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:36:40,531][INFO] Training complete in 1m 3s
+[2026-12-12 06:36:40,531][INFO] Epoch 60/119
+[2026-12-12 06:36:40,531][INFO] --------------------------------------------------
+[2026-12-12 06:37:43,168][INFO] Loss: 1.0494 Cls_Loss:0.3827 KL_Loss:0.2302 Triplet_Loss 0.4365 Satellite_Acc: 0.9539  Drone_Acc: 0.9806 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:37:43,169][INFO] Training complete in 1m 3s
+[2026-12-12 06:37:43,169][INFO] Epoch 61/119
+[2026-12-12 06:37:43,169][INFO] --------------------------------------------------
+[2026-12-12 06:38:45,681][INFO] Loss: 1.0260 Cls_Loss:0.3697 KL_Loss:0.2202 Triplet_Loss 0.4360 Satellite_Acc: 0.9574  Drone_Acc: 0.9818 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:38:45,682][INFO] Training complete in 1m 3s
+[2026-12-12 06:38:45,682][INFO] Epoch 62/119
+[2026-12-12 06:38:45,682][INFO] --------------------------------------------------
+[2026-12-12 06:39:47,846][INFO] Loss: 1.0212 Cls_Loss:0.3660 KL_Loss:0.2200 Triplet_Loss 0.4352 Satellite_Acc: 0.9570  Drone_Acc: 0.9805 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:39:47,846][INFO] Training complete in 1m 2s
+[2026-12-12 06:39:47,846][INFO] Epoch 63/119
+[2026-12-12 06:39:47,847][INFO] --------------------------------------------------
+[2026-12-12 06:40:50,566][INFO] Loss: 1.0406 Cls_Loss:0.3782 KL_Loss:0.2274 Triplet_Loss 0.4351 Satellite_Acc: 0.9573  Drone_Acc: 0.9790 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:40:50,567][INFO] Training complete in 1m 3s
+[2026-12-12 06:40:50,567][INFO] Epoch 64/119
+[2026-12-12 06:40:50,567][INFO] --------------------------------------------------
+[2026-12-12 06:41:52,445][INFO] Loss: 1.0817 Cls_Loss:0.3971 KL_Loss:0.2462 Triplet_Loss 0.4384 Satellite_Acc: 0.9489  Drone_Acc: 0.9799 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:41:52,446][INFO] Training complete in 1m 2s
+[2026-12-12 06:41:52,446][INFO] Epoch 65/119
+[2026-12-12 06:41:52,446][INFO] --------------------------------------------------
+[2026-12-12 06:42:55,577][INFO] Loss: 1.0371 Cls_Loss:0.3732 KL_Loss:0.2287 Triplet_Loss 0.4352 Satellite_Acc: 0.9527  Drone_Acc: 0.9812 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:42:55,577][INFO] Training complete in 1m 3s
+[2026-12-12 06:42:55,577][INFO] Epoch 66/119
+[2026-12-12 06:42:55,577][INFO] --------------------------------------------------
+[2026-12-12 06:43:58,365][INFO] Loss: 0.9929 Cls_Loss:0.3455 KL_Loss:0.2125 Triplet_Loss 0.4349 Satellite_Acc: 0.9594  Drone_Acc: 0.9839 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:43:58,366][INFO] Training complete in 1m 3s
+[2026-12-12 06:43:58,366][INFO] Epoch 67/119
+[2026-12-12 06:43:58,366][INFO] --------------------------------------------------
+[2026-12-12 06:45:01,961][INFO] Loss: 0.9812 Cls_Loss:0.3370 KL_Loss:0.2112 Triplet_Loss 0.4330 Satellite_Acc: 0.9610  Drone_Acc: 0.9808 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:45:01,962][INFO] Training complete in 1m 4s
+[2026-12-12 06:45:01,962][INFO] Epoch 68/119
+[2026-12-12 06:45:01,962][INFO] --------------------------------------------------
+[2026-12-12 06:46:04,913][INFO] Loss: 0.9508 Cls_Loss:0.3198 KL_Loss:0.2010 Triplet_Loss 0.4300 Satellite_Acc: 0.9598  Drone_Acc: 0.9806 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:46:04,914][INFO] Training complete in 1m 3s
+[2026-12-12 06:46:04,914][INFO] Epoch 69/119
+[2026-12-12 06:46:04,914][INFO] --------------------------------------------------
+[2026-12-12 06:47:07,890][INFO] Loss: 0.9926 Cls_Loss:0.3435 KL_Loss:0.2151 Triplet_Loss 0.4340 Satellite_Acc: 0.9626  Drone_Acc: 0.9809 lr_backbone:0.003000 lr_other 0.010000
+[2026-12-12 06:47:07,890][INFO] Training complete in 1m 3s
+[2026-12-12 06:47:07,890][INFO] Epoch 70/119
+[2026-12-12 06:47:07,890][INFO] --------------------------------------------------
+[2026-12-12 06:48:12,674][INFO] Loss: 0.8449 Cls_Loss:0.2616 KL_Loss:0.1580 Triplet_Loss 0.4252 Satellite_Acc: 0.9715  Drone_Acc: 0.9870 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 06:48:12,674][INFO] Training complete in 1m 5s
+[2026-12-12 06:48:12,675][INFO] Epoch 71/119
+[2026-12-12 06:48:12,675][INFO] --------------------------------------------------
+[2026-12-12 06:49:19,806][INFO] Loss: 0.7796 Cls_Loss:0.2210 KL_Loss:0.1386 Triplet_Loss 0.4201 Satellite_Acc: 0.9777  Drone_Acc: 0.9882 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 06:49:19,806][INFO] Training complete in 1m 7s
+[2026-12-12 06:49:19,806][INFO] Epoch 72/119
+[2026-12-12 06:49:19,806][INFO] --------------------------------------------------
+[2026-12-12 06:50:25,398][INFO] Loss: 0.7907 Cls_Loss:0.2269 KL_Loss:0.1462 Triplet_Loss 0.4175 Satellite_Acc: 0.9737  Drone_Acc: 0.9883 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 06:50:25,398][INFO] Training complete in 1m 6s
+[2026-12-12 06:50:25,398][INFO] Epoch 73/119
+[2026-12-12 06:50:25,399][INFO] --------------------------------------------------
+[2026-12-12 06:51:31,300][INFO] Loss: 0.7922 Cls_Loss:0.2293 KL_Loss:0.1443 Triplet_Loss 0.4186 Satellite_Acc: 0.9733  Drone_Acc: 0.9876 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 06:51:31,301][INFO] Training complete in 1m 6s
+[2026-12-12 06:51:31,301][INFO] Epoch 74/119
+[2026-12-12 06:51:31,301][INFO] --------------------------------------------------
+[2026-12-12 06:52:37,518][INFO] Loss: 0.7575 Cls_Loss:0.2096 KL_Loss:0.1327 Triplet_Loss 0.4151 Satellite_Acc: 0.9774  Drone_Acc: 0.9888 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 06:52:37,519][INFO] Training complete in 1m 6s
+[2026-12-12 06:52:37,519][INFO] Epoch 75/119
+[2026-12-12 06:52:37,519][INFO] --------------------------------------------------
+[2026-12-12 06:53:42,013][INFO] Loss: 0.7456 Cls_Loss:0.2034 KL_Loss:0.1270 Triplet_Loss 0.4152 Satellite_Acc: 0.9777  Drone_Acc: 0.9897 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 06:53:42,014][INFO] Training complete in 1m 4s
+[2026-12-12 06:53:42,014][INFO] Epoch 76/119
+[2026-12-12 06:53:42,014][INFO] --------------------------------------------------
+[2026-12-12 06:54:47,004][INFO] Loss: 0.7254 Cls_Loss:0.1919 KL_Loss:0.1207 Triplet_Loss 0.4128 Satellite_Acc: 0.9798  Drone_Acc: 0.9892 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 06:54:47,004][INFO] Training complete in 1m 5s
+[2026-12-12 06:54:47,005][INFO] Epoch 77/119
+[2026-12-12 06:54:47,005][INFO] --------------------------------------------------
+[2026-12-12 06:55:54,216][INFO] Loss: 0.7357 Cls_Loss:0.1984 KL_Loss:0.1236 Triplet_Loss 0.4138 Satellite_Acc: 0.9790  Drone_Acc: 0.9874 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 06:55:54,216][INFO] Training complete in 1m 7s
+[2026-12-12 06:55:54,216][INFO] Epoch 78/119
+[2026-12-12 06:55:54,216][INFO] --------------------------------------------------
+[2026-12-12 06:57:00,569][INFO] Loss: 0.7135 Cls_Loss:0.1857 KL_Loss:0.1151 Triplet_Loss 0.4127 Satellite_Acc: 0.9806  Drone_Acc: 0.9904 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 06:57:00,569][INFO] Training complete in 1m 6s
+[2026-12-12 06:57:00,569][INFO] Epoch 79/119
+[2026-12-12 06:57:00,569][INFO] --------------------------------------------------
+[2026-12-12 06:58:06,917][INFO] Loss: 0.7362 Cls_Loss:0.1951 KL_Loss:0.1256 Triplet_Loss 0.4155 Satellite_Acc: 0.9781  Drone_Acc: 0.9895 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 06:58:06,918][INFO] Training complete in 1m 6s
+[2026-12-12 06:58:06,918][INFO] Epoch 80/119
+[2026-12-12 06:58:06,918][INFO] --------------------------------------------------
+[2026-12-12 06:59:12,691][INFO] Loss: 0.7456 Cls_Loss:0.2010 KL_Loss:0.1303 Triplet_Loss 0.4142 Satellite_Acc: 0.9765  Drone_Acc: 0.9897 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 06:59:12,691][INFO] Training complete in 1m 6s
+[2026-12-12 06:59:12,691][INFO] Epoch 81/119
+[2026-12-12 06:59:12,692][INFO] --------------------------------------------------
+[2026-12-12 07:00:17,094][INFO] Loss: 0.7201 Cls_Loss:0.1878 KL_Loss:0.1198 Triplet_Loss 0.4125 Satellite_Acc: 0.9783  Drone_Acc: 0.9886 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:00:17,095][INFO] Training complete in 1m 4s
+[2026-12-12 07:00:17,095][INFO] Epoch 82/119
+[2026-12-12 07:00:17,095][INFO] --------------------------------------------------
+[2026-12-12 07:01:21,434][INFO] Loss: 0.7174 Cls_Loss:0.1874 KL_Loss:0.1189 Triplet_Loss 0.4111 Satellite_Acc: 0.9805  Drone_Acc: 0.9904 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:01:21,435][INFO] Training complete in 1m 4s
+[2026-12-12 07:01:21,435][INFO] Epoch 83/119
+[2026-12-12 07:01:21,435][INFO] --------------------------------------------------
+[2026-12-12 07:02:26,343][INFO] Loss: 0.7131 Cls_Loss:0.1852 KL_Loss:0.1175 Triplet_Loss 0.4104 Satellite_Acc: 0.9772  Drone_Acc: 0.9897 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:02:26,343][INFO] Training complete in 1m 5s
+[2026-12-12 07:02:26,344][INFO] Epoch 84/119
+[2026-12-12 07:02:26,344][INFO] --------------------------------------------------
+[2026-12-12 07:03:30,541][INFO] Loss: 0.6920 Cls_Loss:0.1755 KL_Loss:0.1080 Triplet_Loss 0.4085 Satellite_Acc: 0.9806  Drone_Acc: 0.9904 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:03:30,542][INFO] Training complete in 1m 4s
+[2026-12-12 07:03:30,542][INFO] Epoch 85/119
+[2026-12-12 07:03:30,542][INFO] --------------------------------------------------
+[2026-12-12 07:04:37,529][INFO] Loss: 0.6991 Cls_Loss:0.1773 KL_Loss:0.1128 Triplet_Loss 0.4090 Satellite_Acc: 0.9820  Drone_Acc: 0.9891 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:04:37,530][INFO] Training complete in 1m 7s
+[2026-12-12 07:04:37,530][INFO] Epoch 86/119
+[2026-12-12 07:04:37,530][INFO] --------------------------------------------------
+[2026-12-12 07:05:45,358][INFO] Loss: 0.7057 Cls_Loss:0.1796 KL_Loss:0.1147 Triplet_Loss 0.4113 Satellite_Acc: 0.9795  Drone_Acc: 0.9901 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:05:45,358][INFO] Training complete in 1m 8s
+[2026-12-12 07:05:45,358][INFO] Epoch 87/119
+[2026-12-12 07:05:45,359][INFO] --------------------------------------------------
+[2026-12-12 07:06:51,517][INFO] Loss: 0.6744 Cls_Loss:0.1652 KL_Loss:0.1016 Triplet_Loss 0.4076 Satellite_Acc: 0.9829  Drone_Acc: 0.9904 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:06:51,517][INFO] Training complete in 1m 6s
+[2026-12-12 07:06:51,517][INFO] Epoch 88/119
+[2026-12-12 07:06:51,517][INFO] --------------------------------------------------
+[2026-12-12 07:07:58,396][INFO] Loss: 0.7050 Cls_Loss:0.1818 KL_Loss:0.1151 Triplet_Loss 0.4081 Satellite_Acc: 0.9792  Drone_Acc: 0.9892 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:07:58,396][INFO] Training complete in 1m 7s
+[2026-12-12 07:07:58,396][INFO] Epoch 89/119
+[2026-12-12 07:07:58,396][INFO] --------------------------------------------------
+[2026-12-12 07:09:04,726][INFO] Loss: 0.7032 Cls_Loss:0.1806 KL_Loss:0.1160 Triplet_Loss 0.4065 Satellite_Acc: 0.9775  Drone_Acc: 0.9883 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:09:04,727][INFO] Training complete in 1m 6s
+[2026-12-12 07:09:04,727][INFO] Epoch 90/119
+[2026-12-12 07:09:04,727][INFO] --------------------------------------------------
+[2026-12-12 07:10:10,170][INFO] Loss: 0.6884 Cls_Loss:0.1740 KL_Loss:0.1057 Triplet_Loss 0.4086 Satellite_Acc: 0.9798  Drone_Acc: 0.9902 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:10:10,170][INFO] Training complete in 1m 5s
+[2026-12-12 07:10:10,170][INFO] Epoch 91/119
+[2026-12-12 07:10:10,170][INFO] --------------------------------------------------
+[2026-12-12 07:11:15,108][INFO] Loss: 0.6764 Cls_Loss:0.1686 KL_Loss:0.1011 Triplet_Loss 0.4067 Satellite_Acc: 0.9815  Drone_Acc: 0.9882 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:11:15,108][INFO] Training complete in 1m 5s
+[2026-12-12 07:11:15,109][INFO] Epoch 92/119
+[2026-12-12 07:11:15,109][INFO] --------------------------------------------------
+[2026-12-12 07:12:21,240][INFO] Loss: 0.6699 Cls_Loss:0.1627 KL_Loss:0.1005 Triplet_Loss 0.4067 Satellite_Acc: 0.9835  Drone_Acc: 0.9894 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:12:21,241][INFO] Training complete in 1m 6s
+[2026-12-12 07:12:21,241][INFO] Epoch 93/119
+[2026-12-12 07:12:21,241][INFO] --------------------------------------------------
+[2026-12-12 07:13:28,051][INFO] Loss: 0.6785 Cls_Loss:0.1670 KL_Loss:0.1023 Triplet_Loss 0.4092 Satellite_Acc: 0.9823  Drone_Acc: 0.9891 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:13:28,052][INFO] Training complete in 1m 7s
+[2026-12-12 07:13:28,052][INFO] Epoch 94/119
+[2026-12-12 07:13:28,052][INFO] --------------------------------------------------
+[2026-12-12 07:14:34,034][INFO] Loss: 0.6636 Cls_Loss:0.1602 KL_Loss:0.0962 Triplet_Loss 0.4072 Satellite_Acc: 0.9839  Drone_Acc: 0.9894 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:14:34,035][INFO] Training complete in 1m 6s
+[2026-12-12 07:14:34,035][INFO] Epoch 95/119
+[2026-12-12 07:14:34,035][INFO] --------------------------------------------------
+[2026-12-12 07:15:40,076][INFO] Loss: 0.6811 Cls_Loss:0.1683 KL_Loss:0.1056 Triplet_Loss 0.4072 Satellite_Acc: 0.9793  Drone_Acc: 0.9891 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:15:40,076][INFO] Training complete in 1m 6s
+[2026-12-12 07:15:40,077][INFO] Epoch 96/119
+[2026-12-12 07:15:40,077][INFO] --------------------------------------------------
+[2026-12-12 07:16:45,185][INFO] Loss: 0.7000 Cls_Loss:0.1767 KL_Loss:0.1145 Triplet_Loss 0.4087 Satellite_Acc: 0.9792  Drone_Acc: 0.9905 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:16:45,185][INFO] Training complete in 1m 5s
+[2026-12-12 07:16:45,185][INFO] Epoch 97/119
+[2026-12-12 07:16:45,185][INFO] --------------------------------------------------
+[2026-12-12 07:17:50,261][INFO] Loss: 0.6677 Cls_Loss:0.1611 KL_Loss:0.1002 Triplet_Loss 0.4063 Satellite_Acc: 0.9840  Drone_Acc: 0.9895 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:17:50,262][INFO] Training complete in 1m 5s
+[2026-12-12 07:17:50,262][INFO] Epoch 98/119
+[2026-12-12 07:17:50,262][INFO] --------------------------------------------------
+[2026-12-12 07:18:56,045][INFO] Loss: 0.6695 Cls_Loss:0.1634 KL_Loss:0.1009 Triplet_Loss 0.4051 Satellite_Acc: 0.9832  Drone_Acc: 0.9901 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:18:56,046][INFO] Training complete in 1m 6s
+[2026-12-12 07:18:56,046][INFO] Epoch 99/119
+[2026-12-12 07:18:56,046][INFO] --------------------------------------------------
+[2026-12-12 07:20:00,670][INFO] Loss: 0.6746 Cls_Loss:0.1657 KL_Loss:0.1028 Triplet_Loss 0.4061 Satellite_Acc: 0.9815  Drone_Acc: 0.9897 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:20:00,670][INFO] Training complete in 1m 5s
+[2026-12-12 07:20:00,670][INFO] Epoch 100/119
+[2026-12-12 07:20:00,671][INFO] --------------------------------------------------
+[2026-12-12 07:21:06,676][INFO] Loss: 0.6647 Cls_Loss:0.1621 KL_Loss:0.0978 Triplet_Loss 0.4048 Satellite_Acc: 0.9817  Drone_Acc: 0.9900 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:21:06,676][INFO] Training complete in 1m 6s
+[2026-12-12 07:21:06,676][INFO] Epoch 101/119
+[2026-12-12 07:21:06,676][INFO] --------------------------------------------------
+[2026-12-12 07:22:12,766][INFO] Loss: 0.6670 Cls_Loss:0.1632 KL_Loss:0.0997 Triplet_Loss 0.4041 Satellite_Acc: 0.9808  Drone_Acc: 0.9900 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:22:12,767][INFO] Training complete in 1m 6s
+[2026-12-12 07:22:12,767][INFO] Epoch 102/119
+[2026-12-12 07:22:12,767][INFO] --------------------------------------------------
+[2026-12-12 07:23:18,581][INFO] Loss: 0.6657 Cls_Loss:0.1596 KL_Loss:0.1006 Triplet_Loss 0.4056 Satellite_Acc: 0.9809  Drone_Acc: 0.9911 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:23:18,582][INFO] Training complete in 1m 6s
+[2026-12-12 07:23:18,582][INFO] Epoch 103/119
+[2026-12-12 07:23:18,582][INFO] --------------------------------------------------
+[2026-12-12 07:24:24,184][INFO] Loss: 0.6538 Cls_Loss:0.1552 KL_Loss:0.0942 Triplet_Loss 0.4043 Satellite_Acc: 0.9836  Drone_Acc: 0.9908 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:24:24,184][INFO] Training complete in 1m 6s
+[2026-12-12 07:24:24,184][INFO] Epoch 104/119
+[2026-12-12 07:24:24,185][INFO] --------------------------------------------------
+[2026-12-12 07:25:29,211][INFO] Loss: 0.6657 Cls_Loss:0.1620 KL_Loss:0.0985 Triplet_Loss 0.4051 Satellite_Acc: 0.9814  Drone_Acc: 0.9897 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:25:29,212][INFO] Training complete in 1m 5s
+[2026-12-12 07:25:29,212][INFO] Epoch 105/119
+[2026-12-12 07:25:29,212][INFO] --------------------------------------------------
+[2026-12-12 07:26:33,424][INFO] Loss: 0.6630 Cls_Loss:0.1613 KL_Loss:0.0977 Triplet_Loss 0.4041 Satellite_Acc: 0.9817  Drone_Acc: 0.9902 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:26:33,425][INFO] Training complete in 1m 4s
+[2026-12-12 07:26:33,425][INFO] Epoch 106/119
+[2026-12-12 07:26:33,425][INFO] --------------------------------------------------
+[2026-12-12 07:27:38,216][INFO] Loss: 0.6648 Cls_Loss:0.1609 KL_Loss:0.0995 Triplet_Loss 0.4044 Satellite_Acc: 0.9821  Drone_Acc: 0.9901 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:27:38,216][INFO] Training complete in 1m 5s
+[2026-12-12 07:27:38,216][INFO] Epoch 107/119
+[2026-12-12 07:27:38,217][INFO] --------------------------------------------------
+[2026-12-12 07:28:42,073][INFO] Loss: 0.6621 Cls_Loss:0.1588 KL_Loss:0.0991 Triplet_Loss 0.4043 Satellite_Acc: 0.9818  Drone_Acc: 0.9911 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:28:42,073][INFO] Training complete in 1m 4s
+[2026-12-12 07:28:42,073][INFO] Epoch 108/119
+[2026-12-12 07:28:42,073][INFO] --------------------------------------------------
+[2026-12-12 07:29:46,558][INFO] Loss: 0.6623 Cls_Loss:0.1589 KL_Loss:0.0983 Triplet_Loss 0.4051 Satellite_Acc: 0.9840  Drone_Acc: 0.9882 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:29:46,559][INFO] Training complete in 1m 4s
+[2026-12-12 07:29:46,559][INFO] Epoch 109/119
+[2026-12-12 07:29:46,559][INFO] --------------------------------------------------
+[2026-12-12 07:30:51,653][INFO] Loss: 0.6582 Cls_Loss:0.1571 KL_Loss:0.0972 Triplet_Loss 0.4039 Satellite_Acc: 0.9846  Drone_Acc: 0.9891 lr_backbone:0.000300 lr_other 0.001000
+[2026-12-12 07:30:51,653][INFO] Training complete in 1m 5s
+[2026-12-12 07:30:51,654][INFO] Epoch 110/119
+[2026-12-12 07:30:51,654][INFO] --------------------------------------------------
+[2026-12-12 07:31:55,640][INFO] Loss: 0.6426 Cls_Loss:0.1495 KL_Loss:0.0891 Triplet_Loss 0.4039 Satellite_Acc: 0.9874  Drone_Acc: 0.9897 lr_backbone:0.000030 lr_other 0.000100
+[2026-12-12 07:31:55,640][INFO] Training complete in 1m 4s
+[2026-12-12 07:31:55,641][INFO] Epoch 111/119
+[2026-12-12 07:31:55,641][INFO] --------------------------------------------------
+[2026-12-12 07:33:02,018][INFO] Loss: 0.6592 Cls_Loss:0.1570 KL_Loss:0.0975 Triplet_Loss 0.4048 Satellite_Acc: 0.9830  Drone_Acc: 0.9902 lr_backbone:0.000030 lr_other 0.000100
+[2026-12-12 07:33:02,018][INFO] Training complete in 1m 6s
+[2026-12-12 07:33:02,018][INFO] Epoch 112/119
+[2026-12-12 07:33:02,019][INFO] --------------------------------------------------
+[2026-12-12 07:34:09,517][INFO] Loss: 0.6564 Cls_Loss:0.1563 KL_Loss:0.0954 Triplet_Loss 0.4047 Satellite_Acc: 0.9830  Drone_Acc: 0.9908 lr_backbone:0.000030 lr_other 0.000100
+[2026-12-12 07:34:09,518][INFO] Training complete in 1m 7s
+[2026-12-12 07:34:09,518][INFO] Epoch 113/119
+[2026-12-12 07:34:09,518][INFO] --------------------------------------------------
+[2026-12-12 07:35:15,379][INFO] Loss: 0.6397 Cls_Loss:0.1474 KL_Loss:0.0906 Triplet_Loss 0.4017 Satellite_Acc: 0.9843  Drone_Acc: 0.9902 lr_backbone:0.000030 lr_other 0.000100
+[2026-12-12 07:35:15,379][INFO] Training complete in 1m 6s
+[2026-12-12 07:35:15,379][INFO] Epoch 114/119
+[2026-12-12 07:35:15,379][INFO] --------------------------------------------------
+[2026-12-12 07:36:24,189][INFO] Loss: 0.6385 Cls_Loss:0.1486 KL_Loss:0.0872 Triplet_Loss 0.4027 Satellite_Acc: 0.9852  Drone_Acc: 0.9911 lr_backbone:0.000030 lr_other 0.000100
+[2026-12-12 07:36:24,189][INFO] Training complete in 1m 9s
+[2026-12-12 07:36:24,189][INFO] Epoch 115/119
+[2026-12-12 07:36:24,189][INFO] --------------------------------------------------
+[2026-12-12 07:37:32,568][INFO] Loss: 0.6476 Cls_Loss:0.1528 KL_Loss:0.0923 Triplet_Loss 0.4024 Satellite_Acc: 0.9845  Drone_Acc: 0.9907 lr_backbone:0.000030 lr_other 0.000100
+[2026-12-12 07:37:32,569][INFO] Training complete in 1m 8s
+[2026-12-12 07:37:32,569][INFO] Epoch 116/119
+[2026-12-12 07:37:32,569][INFO] --------------------------------------------------
+[2026-12-12 07:38:39,494][INFO] Loss: 0.6387 Cls_Loss:0.1486 KL_Loss:0.0883 Triplet_Loss 0.4017 Satellite_Acc: 0.9852  Drone_Acc: 0.9910 lr_backbone:0.000030 lr_other 0.000100
+[2026-12-12 07:38:39,494][INFO] Training complete in 1m 7s
+[2026-12-12 07:38:39,495][INFO] Epoch 117/119
+[2026-12-12 07:38:39,495][INFO] --------------------------------------------------
+[2026-12-12 07:39:46,805][INFO] Loss: 0.6553 Cls_Loss:0.1569 KL_Loss:0.0960 Triplet_Loss 0.4024 Satellite_Acc: 0.9843  Drone_Acc: 0.9905 lr_backbone:0.000030 lr_other 0.000100
+[2026-12-12 07:39:46,806][INFO] Training complete in 1m 7s
+[2026-12-12 07:39:46,806][INFO] Epoch 118/119
+[2026-12-12 07:39:46,806][INFO] --------------------------------------------------
+[2026-12-12 07:40:53,569][INFO] Loss: 0.6491 Cls_Loss:0.1539 KL_Loss:0.0934 Triplet_Loss 0.4019 Satellite_Acc: 0.9848  Drone_Acc: 0.9888 lr_backbone:0.000030 lr_other 0.000100
+[2026-12-12 07:40:53,569][INFO] Training complete in 1m 7s
+[2026-12-12 07:40:53,570][INFO] Epoch 119/119
+[2026-12-12 07:40:53,570][INFO] --------------------------------------------------
+[2026-12-12 07:42:01,170][INFO] Loss: 0.6471 Cls_Loss:0.1513 KL_Loss:0.0917 Triplet_Loss 0.4041 Satellite_Acc: 0.9848  Drone_Acc: 0.9905 lr_backbone:0.000030 lr_other 0.000100
+[2026-12-12 07:42:02,248][INFO] Training complete in 1m 9s
+/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+vitb_lpn_b2_bs32_seed666
+We use the scale: 1
+-------test-----------
+这是net_119.pth的结果
+3 -> 1:
+drone -> satellite
+  0%|          | 0/73 [00:00<?, ?it/s]  1%|▏         | 1/73 [00:05<06:34,  5.48s/it]  3%|▎         | 2/73 [00:06<03:13,  2.72s/it]  4%|▍         | 3/73 [00:08<02:48,  2.41s/it]  5%|▌         | 4/73 [00:09<02:02,  1.77s/it]  7%|▋         | 5/73 [00:11<02:27,  2.16s/it]  8%|▊         | 6/73 [00:12<01:54,  1.71s/it] 10%|▉         | 7/73 [00:15<02:16,  2.08s/it] 11%|█         | 8/73 [00:16<01:49,  1.68s/it] 12%|█▏        | 9/73 [00:19<02:10,  2.04s/it] 14%|█▎        | 10/73 [00:20<01:44,  1.66s/it] 15%|█▌        | 11/73 [00:22<02:00,  1.95s/it] 16%|█▋        | 12/73 [00:23<01:38,  1.62s/it] 18%|█▊        | 13/73 [00:26<01:58,  1.97s/it] 19%|█▉        | 14/73 [00:27<01:36,  1.63s/it] 21%|██        | 15/73 [00:29<01:51,  1.92s/it] 22%|██▏       | 16/73 [00:30<01:31,  1.61s/it] 23%|██▎       | 17/73 [00:33<01:47,  1.93s/it] 25%|██▍       | 18/73 [00:34<01:28,  1.62s/it] 26%|██▌       | 19/73 [00:36<01:42,  1.90s/it] 27%|██▋       | 20/73 [00:37<01:24,  1.60s/it] 29%|██▉       | 21/73 [00:40<01:38,  1.90s/it] 30%|███       | 22/73 [00:41<01:21,  1.60s/it] 32%|███▏      | 23/73 [00:43<01:34,  1.89s/it] 33%|███▎      | 24/73 [00:44<01:18,  1.59s/it] 34%|███▍      | 25/73 [00:47<01:29,  1.86s/it] 36%|███▌      | 26/73 [00:48<01:13,  1.57s/it] 37%|███▋      | 27/73 [00:50<01:24,  1.83s/it] 38%|███▊      | 28/73 [00:51<01:10,  1.56s/it] 40%|███▉      | 29/73 [00:53<01:17,  1.76s/it] 41%|████      | 30/73 [00:54<01:08,  1.59s/it] 42%|████▏     | 31/73 [00:57<01:19,  1.88s/it] 44%|████▍     | 32/73 [00:58<01:04,  1.58s/it] 45%|████▌     | 33/73 [01:00<01:16,  1.92s/it] 47%|████▋     | 34/73 [01:01<01:02,  1.60s/it] 48%|████▊     | 35/73 [01:04<01:11,  1.89s/it] 49%|████▉     | 36/73 [01:05<00:58,  1.57s/it] 51%|█████     | 37/73 [01:07<01:08,  1.90s/it] 52%|█████▏    | 38/73 [01:08<00:55,  1.57s/it] 53%|█████▎    | 39/73 [01:11<01:02,  1.85s/it] 55%|█████▍    | 40/73 [01:12<00:51,  1.57s/it] 56%|█████▌    | 41/73 [01:14<00:59,  1.87s/it] 58%|█████▊    | 42/73 [01:15<00:48,  1.57s/it] 59%|█████▉    | 43/73 [01:18<00:57,  1.90s/it] 60%|██████    | 44/73 [01:19<00:45,  1.57s/it] 62%|██████▏   | 45/73 [01:21<00:50,  1.80s/it] 63%|██████▎   | 46/73 [01:22<00:42,  1.56s/it] 64%|██████▍   | 47/73 [01:24<00:48,  1.88s/it] 66%|██████▌   | 48/73 [01:25<00:39,  1.58s/it] 67%|██████▋   | 49/73 [01:28<00:44,  1.86s/it] 68%|██████▊   | 50/73 [01:29<00:38,  1.66s/it] 70%|██████▉   | 51/73 [01:31<00:41,  1.87s/it] 71%|███████   | 52/73 [01:32<00:33,  1.62s/it] 73%|███████▎  | 53/73 [01:35<00:38,  1.91s/it] 74%|███████▍  | 54/73 [01:36<00:30,  1.59s/it] 75%|███████▌  | 55/73 [01:38<00:33,  1.85s/it] 77%|███████▋  | 56/73 [01:39<00:26,  1.58s/it] 78%|███████▊  | 57/73 [01:42<00:29,  1.85s/it] 79%|███████▉  | 58/73 [01:43<00:25,  1.68s/it] 81%|████████  | 59/73 [01:45<00:25,  1.80s/it] 82%|████████▏ | 60/73 [01:47<00:21,  1.68s/it] 84%|████████▎ | 61/73 [01:49<00:21,  1.82s/it] 85%|████████▍ | 62/73 [01:50<00:18,  1.70s/it] 86%|████████▋ | 63/73 [01:52<00:18,  1.90s/it] 88%|████████▊ | 64/73 [01:54<00:14,  1.66s/it] 89%|████████▉ | 65/73 [01:56<00:15,  1.95s/it] 90%|█████████ | 66/73 [01:57<00:11,  1.70s/it] 92%|█████████▏| 67/73 [02:00<00:11,  1.85s/it] 93%|█████████▎| 68/73 [02:01<00:08,  1.68s/it] 95%|█████████▍| 69/73 [02:03<00:07,  1.81s/it] 96%|█████████▌| 70/73 [02:04<00:05,  1.69s/it] 97%|█████████▋| 71/73 [02:07<00:03,  1.88s/it] 99%|█████████▊| 72/73 [02:08<00:01,  1.70s/it]100%|██████████| 73/73 [02:10<00:00,  1.75s/it]100%|██████████| 73/73 [02:10<00:00,  1.78s/it]
+  0%|          | 0/569 [00:00<?, ?it/s]  0%|          | 1/569 [00:02<22:51,  2.41s/it]  0%|          | 2/569 [00:03<14:15,  1.51s/it]  1%|          | 3/569 [00:04<11:28,  1.22s/it]  1%|          | 4/569 [00:05<10:10,  1.08s/it]  1%|          | 5/569 [00:05<09:27,  1.01s/it]  1%|          | 6/569 [00:06<09:00,  1.04it/s]  1%|          | 7/569 [00:07<08:43,  1.07it/s]  1%|▏         | 8/569 [00:08<08:32,  1.10it/s]  2%|▏         | 9/569 [00:09<08:24,  1.11it/s]  2%|▏         | 10/569 [00:10<08:18,  1.12it/s]  2%|▏         | 11/569 [00:11<08:14,  1.13it/s]  2%|▏         | 12/569 [00:12<08:10,  1.14it/s]  2%|▏         | 13/569 [00:12<08:07,  1.14it/s]  2%|▏         | 14/569 [00:13<08:05,  1.14it/s]  3%|▎         | 15/569 [00:14<08:02,  1.15it/s]  3%|▎         | 16/569 [00:15<08:00,  1.15it/s]  3%|▎         | 17/569 [00:16<07:57,  1.15it/s]  3%|▎         | 18/569 [00:17<07:54,  1.16it/s]  3%|▎         | 19/569 [00:18<07:53,  1.16it/s]  4%|▎         | 20/569 [00:18<07:51,  1.16it/s]  4%|▎         | 21/569 [00:19<07:48,  1.17it/s]  4%|▍         | 22/569 [00:20<07:46,  1.17it/s]  4%|▍         | 23/569 [00:21<07:45,  1.17it/s]  4%|▍         | 24/569 [00:22<07:43,  1.18it/s]  4%|▍         | 25/569 [00:23<07:41,  1.18it/s]  5%|▍         | 26/569 [00:23<07:40,  1.18it/s]  5%|▍         | 27/569 [00:24<07:38,  1.18it/s]  5%|▍         | 28/569 [00:25<07:35,  1.19it/s]  5%|▌         | 29/569 [00:26<07:35,  1.19it/s]  5%|▌         | 30/569 [00:27<07:31,  1.19it/s]  5%|▌         | 31/569 [00:28<07:29,  1.20it/s]  6%|▌         | 32/569 [00:28<07:27,  1.20it/s]  6%|▌         | 33/569 [00:29<07:24,  1.21it/s]  6%|▌         | 34/569 [00:30<07:22,  1.21it/s]  6%|▌         | 35/569 [00:31<07:21,  1.21it/s]  6%|▋         | 36/569 [00:32<07:18,  1.22it/s]  7%|▋         | 37/569 [00:33<07:17,  1.22it/s]  7%|▋         | 38/569 [00:33<07:15,  1.22it/s]  7%|▋         | 39/569 [00:34<07:12,  1.23it/s]  7%|▋         | 40/569 [00:35<07:11,  1.23it/s]  7%|▋         | 41/569 [00:36<07:10,  1.23it/s]  7%|▋         | 42/569 [00:37<07:08,  1.23it/s]  8%|▊         | 43/569 [00:37<07:07,  1.23it/s]  8%|▊         | 44/569 [00:38<07:05,  1.23it/s]  8%|▊         | 45/569 [00:39<07:05,  1.23it/s]  8%|▊         | 46/569 [00:40<07:03,  1.24it/s]  8%|▊         | 47/569 [00:41<07:02,  1.24it/s]  8%|▊         | 48/569 [00:41<07:01,  1.24it/s]  9%|▊         | 49/569 [00:42<07:00,  1.24it/s]  9%|▉         | 50/569 [00:43<06:59,  1.24it/s]  9%|▉         | 51/569 [00:44<06:59,  1.24it/s]  9%|▉         | 52/569 [00:45<06:57,  1.24it/s]  9%|▉         | 53/569 [00:46<06:57,  1.24it/s]  9%|▉         | 54/569 [00:46<06:56,  1.24it/s] 10%|▉         | 55/569 [00:47<06:55,  1.24it/s] 10%|▉         | 56/569 [00:48<06:54,  1.24it/s] 10%|█         | 57/569 [00:49<06:52,  1.24it/s] 10%|█         | 58/569 [00:50<06:51,  1.24it/s] 10%|█         | 59/569 [00:50<06:51,  1.24it/s] 11%|█         | 60/569 [00:51<06:50,  1.24it/s] 11%|█         | 61/569 [00:52<06:50,  1.24it/s] 11%|█         | 62/569 [00:53<06:49,  1.24it/s] 11%|█         | 63/569 [00:54<06:49,  1.24it/s] 11%|█         | 64/569 [00:54<06:48,  1.24it/s] 11%|█▏        | 65/569 [00:55<06:47,  1.24it/s] 12%|█▏        | 66/569 [00:56<06:46,  1.24it/s] 12%|█▏        | 67/569 [00:57<06:46,  1.23it/s] 12%|█▏        | 68/569 [00:58<06:45,  1.24it/s] 12%|█▏        | 69/569 [00:58<06:45,  1.23it/s] 12%|█▏        | 70/569 [00:59<06:43,  1.24it/s] 12%|█▏        | 71/569 [01:00<06:43,  1.23it/s] 13%|█▎        | 72/569 [01:01<06:42,  1.24it/s] 13%|█▎        | 73/569 [01:02<06:42,  1.23it/s] 13%|█▎        | 74/569 [01:03<06:40,  1.24it/s] 13%|█▎        | 75/569 [01:03<06:40,  1.23it/s] 13%|█▎        | 76/569 [01:04<06:40,  1.23it/s] 14%|█▎        | 77/569 [01:05<06:41,  1.23it/s] 14%|█▎        | 78/569 [01:06<06:39,  1.23it/s] 14%|█▍        | 79/569 [01:07<06:41,  1.22it/s] 14%|█▍        | 80/569 [01:07<06:39,  1.22it/s] 14%|█▍        | 81/569 [01:08<06:41,  1.22it/s] 14%|█▍        | 82/569 [01:09<06:39,  1.22it/s] 15%|█▍        | 83/569 [01:10<06:40,  1.21it/s] 15%|█▍        | 84/569 [01:11<06:40,  1.21it/s] 15%|█▍        | 85/569 [01:12<06:40,  1.21it/s] 15%|█▌        | 86/569 [01:12<06:40,  1.21it/s] 15%|█▌        | 87/569 [01:13<06:39,  1.21it/s] 15%|█▌        | 88/569 [01:14<06:38,  1.21it/s] 16%|█▌        | 89/569 [01:15<06:40,  1.20it/s] 16%|█▌        | 90/569 [01:16<06:40,  1.20it/s] 16%|█▌        | 91/569 [01:17<06:39,  1.20it/s] 16%|█▌        | 92/569 [01:17<06:39,  1.19it/s] 16%|█▋        | 93/569 [01:18<06:39,  1.19it/s] 17%|█▋        | 94/569 [01:19<06:40,  1.19it/s] 17%|█▋        | 95/569 [01:20<06:39,  1.19it/s] 17%|█▋        | 96/569 [01:21<06:39,  1.18it/s] 17%|█▋        | 97/569 [01:22<06:39,  1.18it/s] 17%|█▋        | 98/569 [01:23<06:39,  1.18it/s] 17%|█▋        | 99/569 [01:23<06:38,  1.18it/s] 18%|█▊        | 100/569 [01:24<06:38,  1.18it/s] 18%|█▊        | 101/569 [01:25<06:37,  1.18it/s] 18%|█▊        | 102/569 [01:26<06:36,  1.18it/s] 18%|█▊        | 103/569 [01:27<06:36,  1.18it/s] 18%|█▊        | 104/569 [01:28<06:35,  1.18it/s] 18%|█▊        | 105/569 [01:28<06:34,  1.18it/s] 19%|█▊        | 106/569 [01:29<06:33,  1.18it/s] 19%|█▉        | 107/569 [01:30<06:32,  1.18it/s] 19%|█▉        | 108/569 [01:31<06:31,  1.18it/s] 19%|█▉        | 109/569 [01:32<06:31,  1.18it/s] 19%|█▉        | 110/569 [01:33<06:31,  1.17it/s] 20%|█▉        | 111/569 [01:34<06:30,  1.17it/s] 20%|█▉        | 112/569 [01:34<06:29,  1.17it/s] 20%|█▉        | 113/569 [01:35<06:28,  1.17it/s] 20%|██        | 114/569 [01:36<06:27,  1.17it/s] 20%|██        | 115/569 [01:37<06:26,  1.18it/s] 20%|██        | 116/569 [01:38<06:25,  1.18it/s] 21%|██        | 117/569 [01:39<06:24,  1.18it/s] 21%|██        | 118/569 [01:40<06:22,  1.18it/s] 21%|██        | 119/569 [01:40<06:22,  1.18it/s] 21%|██        | 120/569 [01:41<06:21,  1.18it/s] 21%|██▏       | 121/569 [01:42<06:20,  1.18it/s] 21%|██▏       | 122/569 [01:43<06:19,  1.18it/s] 22%|██▏       | 123/569 [01:44<06:18,  1.18it/s] 22%|██▏       | 124/569 [01:45<06:17,  1.18it/s] 22%|██▏       | 125/569 [01:45<06:17,  1.18it/s] 22%|██▏       | 126/569 [01:46<06:15,  1.18it/s] 22%|██▏       | 127/569 [01:47<06:14,  1.18it/s] 22%|██▏       | 128/569 [01:48<06:14,  1.18it/s] 23%|██▎       | 129/569 [01:49<06:13,  1.18it/s] 23%|██▎       | 130/569 [01:50<06:12,  1.18it/s] 23%|██▎       | 131/569 [01:51<06:12,  1.18it/s] 23%|██▎       | 132/569 [01:51<06:10,  1.18it/s] 23%|██▎       | 133/569 [01:52<06:08,  1.18it/s] 24%|██▎       | 134/569 [01:53<06:07,  1.18it/s] 24%|██▎       | 135/569 [01:54<06:05,  1.19it/s] 24%|██▍       | 136/569 [01:55<06:04,  1.19it/s] 24%|██▍       | 137/569 [01:56<06:03,  1.19it/s] 24%|██▍       | 138/569 [01:56<06:02,  1.19it/s] 24%|██▍       | 139/569 [01:57<06:00,  1.19it/s] 25%|██▍       | 140/569 [01:58<05:59,  1.19it/s] 25%|██▍       | 141/569 [01:59<05:58,  1.19it/s] 25%|██▍       | 142/569 [02:00<05:57,  1.20it/s] 25%|██▌       | 143/569 [02:01<05:56,  1.20it/s] 25%|██▌       | 144/569 [02:01<05:54,  1.20it/s] 25%|██▌       | 145/569 [02:02<05:53,  1.20it/s] 26%|██▌       | 146/569 [02:03<05:52,  1.20it/s] 26%|██▌       | 147/569 [02:04<05:51,  1.20it/s] 26%|██▌       | 148/569 [02:05<05:50,  1.20it/s] 26%|██▌       | 149/569 [02:06<05:48,  1.20it/s] 26%|██▋       | 150/569 [02:06<05:47,  1.20it/s] 27%|██▋       | 151/569 [02:07<05:46,  1.21it/s] 27%|██▋       | 152/569 [02:08<05:45,  1.21it/s] 27%|██▋       | 153/569 [02:09<05:45,  1.21it/s] 27%|██▋       | 154/569 [02:10<05:43,  1.21it/s] 27%|██▋       | 155/569 [02:11<05:42,  1.21it/s] 27%|██▋       | 156/569 [02:11<05:41,  1.21it/s] 28%|██▊       | 157/569 [02:12<05:40,  1.21it/s] 28%|██▊       | 158/569 [02:13<05:39,  1.21it/s] 28%|██▊       | 159/569 [02:14<05:38,  1.21it/s] 28%|██▊       | 160/569 [02:15<05:37,  1.21it/s] 28%|██▊       | 161/569 [02:16<05:35,  1.21it/s] 28%|██▊       | 162/569 [02:16<05:35,  1.21it/s] 29%|██▊       | 163/569 [02:17<05:35,  1.21it/s] 29%|██▉       | 164/569 [02:18<05:34,  1.21it/s] 29%|██▉       | 165/569 [02:19<05:33,  1.21it/s] 29%|██▉       | 166/569 [02:20<05:32,  1.21it/s] 29%|██▉       | 167/569 [02:20<05:31,  1.21it/s] 30%|██▉       | 168/569 [02:21<05:30,  1.21it/s] 30%|██▉       | 169/569 [02:22<05:29,  1.21it/s] 30%|██▉       | 170/569 [02:23<05:28,  1.21it/s] 30%|███       | 171/569 [02:24<05:28,  1.21it/s] 30%|███       | 172/569 [02:25<05:27,  1.21it/s] 30%|███       | 173/569 [02:25<05:27,  1.21it/s] 31%|███       | 174/569 [02:26<05:26,  1.21it/s] 31%|███       | 175/569 [02:27<05:26,  1.21it/s] 31%|███       | 176/569 [02:28<05:26,  1.20it/s] 31%|███       | 177/569 [02:29<05:26,  1.20it/s] 31%|███▏      | 178/569 [02:30<05:24,  1.20it/s] 31%|███▏      | 179/569 [02:30<05:23,  1.20it/s] 32%|███▏      | 180/569 [02:31<05:23,  1.20it/s] 32%|███▏      | 181/569 [02:32<05:22,  1.20it/s] 32%|███▏      | 182/569 [02:33<05:22,  1.20it/s] 32%|███▏      | 183/569 [02:34<05:21,  1.20it/s] 32%|███▏      | 184/569 [02:35<05:21,  1.20it/s] 33%|███▎      | 185/569 [02:35<05:20,  1.20it/s] 33%|███▎      | 186/569 [02:36<05:20,  1.20it/s] 33%|███▎      | 187/569 [02:37<05:18,  1.20it/s] 33%|███▎      | 188/569 [02:38<05:18,  1.20it/s] 33%|███▎      | 189/569 [02:39<05:17,  1.19it/s] 33%|███▎      | 190/569 [02:40<05:17,  1.20it/s] 34%|███▎      | 191/569 [02:40<05:17,  1.19it/s] 34%|███▎      | 192/569 [02:41<05:15,  1.19it/s] 34%|███▍      | 193/569 [02:42<05:15,  1.19it/s] 34%|███▍      | 194/569 [02:43<05:15,  1.19it/s] 34%|███▍      | 195/569 [02:44<05:15,  1.19it/s] 34%|███▍      | 196/569 [02:45<05:14,  1.19it/s] 35%|███▍      | 197/569 [02:45<05:13,  1.19it/s] 35%|███▍      | 198/569 [02:46<05:12,  1.19it/s] 35%|███▍      | 199/569 [02:47<05:12,  1.18it/s] 35%|███▌      | 200/569 [02:48<05:11,  1.19it/s] 35%|███▌      | 201/569 [02:49<05:11,  1.18it/s] 36%|███▌      | 202/569 [02:50<05:10,  1.18it/s] 36%|███▌      | 203/569 [02:51<05:10,  1.18it/s] 36%|███▌      | 204/569 [02:51<05:09,  1.18it/s] 36%|███▌      | 205/569 [02:52<05:09,  1.18it/s] 36%|███▌      | 206/569 [02:53<05:08,  1.18it/s] 36%|███▋      | 207/569 [02:54<05:06,  1.18it/s] 37%|███▋      | 208/569 [02:55<05:06,  1.18it/s] 37%|███▋      | 209/569 [02:56<05:06,  1.18it/s] 37%|███▋      | 210/569 [02:57<05:04,  1.18it/s] 37%|███▋      | 211/569 [02:57<05:03,  1.18it/s] 37%|███▋      | 212/569 [02:58<05:03,  1.18it/s] 37%|███▋      | 213/569 [02:59<05:02,  1.18it/s] 38%|███▊      | 214/569 [03:00<05:02,  1.17it/s] 38%|███▊      | 215/569 [03:01<05:01,  1.17it/s] 38%|███▊      | 216/569 [03:02<05:00,  1.18it/s] 38%|███▊      | 217/569 [03:02<04:58,  1.18it/s] 38%|███▊      | 218/569 [03:03<04:57,  1.18it/s] 38%|███▊      | 219/569 [03:04<04:56,  1.18it/s] 39%|███▊      | 220/569 [03:05<04:55,  1.18it/s] 39%|███▉      | 221/569 [03:06<04:55,  1.18it/s] 39%|███▉      | 222/569 [03:07<04:54,  1.18it/s] 39%|███▉      | 223/569 [03:08<04:52,  1.18it/s] 39%|███▉      | 224/569 [03:08<04:51,  1.18it/s] 40%|███▉      | 225/569 [03:09<04:50,  1.18it/s] 40%|███▉      | 226/569 [03:10<04:50,  1.18it/s] 40%|███▉      | 227/569 [03:11<04:49,  1.18it/s] 40%|████      | 228/569 [03:12<04:48,  1.18it/s] 40%|████      | 229/569 [03:13<04:47,  1.18it/s] 40%|████      | 230/569 [03:13<04:46,  1.18it/s] 41%|████      | 231/569 [03:14<04:45,  1.19it/s] 41%|████      | 232/569 [03:15<04:44,  1.19it/s] 41%|████      | 233/569 [03:16<04:43,  1.19it/s] 41%|████      | 234/569 [03:17<04:42,  1.19it/s] 41%|████▏     | 235/569 [03:18<04:41,  1.19it/s] 41%|████▏     | 236/569 [03:19<04:41,  1.18it/s] 42%|████▏     | 237/569 [03:19<04:40,  1.18it/s] 42%|████▏     | 238/569 [03:20<04:39,  1.18it/s] 42%|████▏     | 239/569 [03:21<04:38,  1.19it/s] 42%|████▏     | 240/569 [03:22<04:37,  1.19it/s] 42%|████▏     | 241/569 [03:23<04:36,  1.19it/s] 43%|████▎     | 242/569 [03:24<04:34,  1.19it/s] 43%|████▎     | 243/569 [03:24<04:34,  1.19it/s] 43%|████▎     | 244/569 [03:25<04:33,  1.19it/s] 43%|████▎     | 245/569 [03:26<04:32,  1.19it/s] 43%|████▎     | 246/569 [03:27<04:31,  1.19it/s] 43%|████▎     | 247/569 [03:28<04:30,  1.19it/s] 44%|████▎     | 248/569 [03:29<04:29,  1.19it/s] 44%|████▍     | 249/569 [03:29<04:28,  1.19it/s] 44%|████▍     | 250/569 [03:30<04:27,  1.19it/s] 44%|████▍     | 251/569 [03:31<04:26,  1.19it/s] 44%|████▍     | 252/569 [03:32<04:25,  1.19it/s] 44%|████▍     | 253/569 [03:33<04:25,  1.19it/s] 45%|████▍     | 254/569 [03:34<04:24,  1.19it/s] 45%|████▍     | 255/569 [03:34<04:23,  1.19it/s] 45%|████▍     | 256/569 [03:35<04:22,  1.19it/s] 45%|████▌     | 257/569 [03:36<04:21,  1.19it/s] 45%|████▌     | 258/569 [03:37<04:20,  1.19it/s] 46%|████▌     | 259/569 [03:38<04:19,  1.19it/s] 46%|████▌     | 260/569 [03:39<04:17,  1.20it/s] 46%|████▌     | 261/569 [03:40<04:17,  1.20it/s] 46%|████▌     | 262/569 [03:40<04:18,  1.19it/s] 46%|████▌     | 263/569 [03:41<04:16,  1.19it/s] 46%|████▋     | 264/569 [03:42<04:15,  1.19it/s] 47%|████▋     | 265/569 [03:43<04:15,  1.19it/s] 47%|████▋     | 266/569 [03:44<04:14,  1.19it/s] 47%|████▋     | 267/569 [03:45<04:13,  1.19it/s] 47%|████▋     | 268/569 [03:45<04:12,  1.19it/s] 47%|████▋     | 269/569 [03:46<04:12,  1.19it/s] 47%|████▋     | 270/569 [03:47<04:10,  1.19it/s] 48%|████▊     | 271/569 [03:48<04:10,  1.19it/s] 48%|████▊     | 272/569 [03:49<04:09,  1.19it/s] 48%|████▊     | 273/569 [03:50<04:08,  1.19it/s] 48%|████▊     | 274/569 [03:50<04:06,  1.19it/s] 48%|████▊     | 275/569 [03:51<04:06,  1.19it/s] 49%|████▊     | 276/569 [03:52<04:05,  1.19it/s] 49%|████▊     | 277/569 [03:53<04:04,  1.19it/s] 49%|████▉     | 278/569 [03:54<04:03,  1.20it/s] 49%|████▉     | 279/569 [03:55<04:02,  1.20it/s] 49%|████▉     | 280/569 [03:55<04:01,  1.20it/s] 49%|████▉     | 281/569 [03:56<04:00,  1.20it/s] 50%|████▉     | 282/569 [03:57<04:00,  1.19it/s] 50%|████▉     | 283/569 [03:58<03:59,  1.19it/s] 50%|████▉     | 284/569 [03:59<03:59,  1.19it/s] 50%|█████     | 285/569 [04:00<03:57,  1.19it/s] 50%|█████     | 286/569 [04:00<03:57,  1.19it/s] 50%|█████     | 287/569 [04:01<03:56,  1.19it/s] 51%|█████     | 288/569 [04:02<03:55,  1.19it/s] 51%|█████     | 289/569 [04:03<03:54,  1.19it/s] 51%|█████     | 290/569 [04:04<03:53,  1.19it/s] 51%|█████     | 291/569 [04:05<03:53,  1.19it/s] 51%|█████▏    | 292/569 [04:06<03:52,  1.19it/s] 51%|█████▏    | 293/569 [04:06<03:51,  1.19it/s] 52%|█████▏    | 294/569 [04:07<03:51,  1.19it/s] 52%|█████▏    | 295/569 [04:08<03:50,  1.19it/s] 52%|█████▏    | 296/569 [04:09<03:50,  1.19it/s] 52%|█████▏    | 297/569 [04:10<03:49,  1.19it/s] 52%|█████▏    | 298/569 [04:11<03:48,  1.19it/s] 53%|█████▎    | 299/569 [04:11<03:47,  1.19it/s] 53%|█████▎    | 300/569 [04:12<03:46,  1.19it/s] 53%|█████▎    | 301/569 [04:13<03:45,  1.19it/s] 53%|█████▎    | 302/569 [04:14<03:45,  1.19it/s] 53%|█████▎    | 303/569 [04:15<03:44,  1.18it/s] 53%|█████▎    | 304/569 [04:16<03:44,  1.18it/s] 54%|█████▎    | 305/569 [04:16<03:43,  1.18it/s] 54%|█████▍    | 306/569 [04:17<03:42,  1.18it/s] 54%|█████▍    | 307/569 [04:18<03:41,  1.19it/s] 54%|█████▍    | 308/569 [04:19<03:40,  1.18it/s] 54%|█████▍    | 309/569 [04:20<03:39,  1.18it/s] 54%|█████▍    | 310/569 [04:21<03:38,  1.18it/s] 55%|█████▍    | 311/569 [04:22<03:37,  1.18it/s] 55%|█████▍    | 312/569 [04:22<03:37,  1.18it/s] 55%|█████▌    | 313/569 [04:23<03:37,  1.18it/s] 55%|█████▌    | 314/569 [04:24<03:36,  1.18it/s] 55%|█████▌    | 315/569 [04:25<03:35,  1.18it/s] 56%|█████▌    | 316/569 [04:26<03:34,  1.18it/s] 56%|█████▌    | 317/569 [04:27<03:33,  1.18it/s] 56%|█████▌    | 318/569 [04:28<03:32,  1.18it/s] 56%|█████▌    | 319/569 [04:28<03:31,  1.18it/s] 56%|█████▌    | 320/569 [04:29<03:31,  1.18it/s] 56%|█████▋    | 321/569 [04:30<03:30,  1.18it/s] 57%|█████▋    | 322/569 [04:31<03:29,  1.18it/s] 57%|█████▋    | 323/569 [04:32<03:29,  1.18it/s] 57%|█████▋    | 324/569 [04:33<03:28,  1.18it/s] 57%|█████▋    | 325/569 [04:33<03:27,  1.18it/s] 57%|█████▋    | 326/569 [04:34<03:26,  1.18it/s] 57%|█████▋    | 327/569 [04:35<03:25,  1.18it/s] 58%|█████▊    | 328/569 [04:36<03:24,  1.18it/s] 58%|█████▊    | 329/569 [04:37<03:23,  1.18it/s] 58%|█████▊    | 330/569 [04:38<03:23,  1.18it/s] 58%|█████▊    | 331/569 [04:39<03:22,  1.17it/s] 58%|█████▊    | 332/569 [04:39<03:21,  1.17it/s] 59%|█████▊    | 333/569 [04:40<03:20,  1.18it/s] 59%|█████▊    | 334/569 [04:41<03:20,  1.17it/s] 59%|█████▉    | 335/569 [04:42<03:18,  1.18it/s] 59%|█████▉    | 336/569 [04:43<03:17,  1.18it/s] 59%|█████▉    | 337/569 [04:44<03:17,  1.18it/s] 59%|█████▉    | 338/569 [04:45<03:16,  1.17it/s] 60%|█████▉    | 339/569 [04:45<03:15,  1.18it/s] 60%|█████▉    | 340/569 [04:46<03:14,  1.17it/s] 60%|█████▉    | 341/569 [04:47<03:13,  1.18it/s] 60%|██████    | 342/569 [04:48<03:12,  1.18it/s] 60%|██████    | 343/569 [04:49<03:12,  1.18it/s] 60%|██████    | 344/569 [04:50<03:11,  1.17it/s] 61%|██████    | 345/569 [04:50<03:10,  1.18it/s] 61%|██████    | 346/569 [04:51<03:09,  1.18it/s] 61%|██████    | 347/569 [04:52<03:08,  1.18it/s] 61%|██████    | 348/569 [04:53<03:07,  1.18it/s] 61%|██████▏   | 349/569 [04:54<03:07,  1.18it/s] 62%|██████▏   | 350/569 [04:55<03:06,  1.18it/s] 62%|██████▏   | 351/569 [04:56<03:05,  1.17it/s] 62%|██████▏   | 352/569 [04:56<03:04,  1.17it/s] 62%|██████▏   | 353/569 [04:57<03:04,  1.17it/s] 62%|██████▏   | 354/569 [04:58<03:03,  1.17it/s] 62%|██████▏   | 355/569 [04:59<03:02,  1.17it/s] 63%|██████▎   | 356/569 [05:00<03:01,  1.17it/s] 63%|██████▎   | 357/569 [05:01<03:01,  1.17it/s] 63%|██████▎   | 358/569 [05:02<03:00,  1.17it/s] 63%|██████▎   | 359/569 [05:02<02:59,  1.17it/s] 63%|██████▎   | 360/569 [05:03<02:58,  1.17it/s] 63%|██████▎   | 361/569 [05:04<02:57,  1.17it/s] 64%|██████▎   | 362/569 [05:05<02:57,  1.17it/s] 64%|██████▍   | 363/569 [05:06<02:56,  1.17it/s] 64%|██████▍   | 364/569 [05:07<02:55,  1.17it/s] 64%|██████▍   | 365/569 [05:08<02:54,  1.17it/s] 64%|██████▍   | 366/569 [05:08<02:53,  1.17it/s] 64%|██████▍   | 367/569 [05:09<02:53,  1.17it/s] 65%|██████▍   | 368/569 [05:10<02:51,  1.17it/s] 65%|██████▍   | 369/569 [05:11<02:51,  1.17it/s] 65%|██████▌   | 370/569 [05:12<02:50,  1.16it/s] 65%|██████▌   | 371/569 [05:13<02:50,  1.16it/s] 65%|██████▌   | 372/569 [05:14<02:48,  1.17it/s] 66%|██████▌   | 373/569 [05:14<02:48,  1.16it/s] 66%|██████▌   | 374/569 [05:15<02:47,  1.16it/s] 66%|██████▌   | 375/569 [05:16<02:47,  1.16it/s] 66%|██████▌   | 376/569 [05:17<02:45,  1.17it/s] 66%|██████▋   | 377/569 [05:18<02:44,  1.17it/s] 66%|██████▋   | 378/569 [05:19<02:43,  1.17it/s] 67%|██████▋   | 379/569 [05:20<02:42,  1.17it/s] 67%|██████▋   | 380/569 [05:20<02:42,  1.17it/s] 67%|██████▋   | 381/569 [05:21<02:41,  1.17it/s] 67%|██████▋   | 382/569 [05:22<02:40,  1.17it/s] 67%|██████▋   | 383/569 [05:23<02:39,  1.17it/s] 67%|██████▋   | 384/569 [05:24<02:38,  1.16it/s] 68%|██████▊   | 385/569 [05:25<02:37,  1.17it/s] 68%|██████▊   | 386/569 [05:26<02:36,  1.17it/s] 68%|██████▊   | 387/569 [05:26<02:36,  1.17it/s] 68%|██████▊   | 388/569 [05:27<02:34,  1.17it/s] 68%|██████▊   | 389/569 [05:28<02:34,  1.17it/s] 69%|██████▊   | 390/569 [05:29<02:33,  1.17it/s] 69%|██████▊   | 391/569 [05:30<02:32,  1.17it/s] 69%|██████▉   | 392/569 [05:31<02:32,  1.16it/s] 69%|██████▉   | 393/569 [05:32<02:30,  1.17it/s] 69%|██████▉   | 394/569 [05:32<02:29,  1.17it/s] 69%|██████▉   | 395/569 [05:33<02:29,  1.17it/s] 70%|██████▉   | 396/569 [05:34<02:27,  1.17it/s] 70%|██████▉   | 397/569 [05:35<02:26,  1.17it/s] 70%|██████▉   | 398/569 [05:36<02:25,  1.17it/s] 70%|███████   | 399/569 [05:37<02:25,  1.17it/s] 70%|███████   | 400/569 [05:38<02:24,  1.17it/s] 70%|███████   | 401/569 [05:38<02:23,  1.17it/s] 71%|███████   | 402/569 [05:39<02:22,  1.17it/s] 71%|███████   | 403/569 [05:40<02:22,  1.17it/s] 71%|███████   | 404/569 [05:41<02:21,  1.17it/s] 71%|███████   | 405/569 [05:42<02:20,  1.17it/s] 71%|███████▏  | 406/569 [05:43<02:19,  1.17it/s] 72%|███████▏  | 407/569 [05:44<02:18,  1.17it/s] 72%|███████▏  | 408/569 [05:44<02:17,  1.17it/s] 72%|███████▏  | 409/569 [05:45<02:17,  1.17it/s] 72%|███████▏  | 410/569 [05:46<02:16,  1.17it/s] 72%|███████▏  | 411/569 [05:47<02:15,  1.17it/s] 72%|███████▏  | 412/569 [05:48<02:14,  1.16it/s] 73%|███████▎  | 413/569 [05:49<02:13,  1.17it/s] 73%|███████▎  | 414/569 [05:50<02:12,  1.17it/s] 73%|███████▎  | 415/569 [05:50<02:12,  1.16it/s] 73%|███████▎  | 416/569 [05:51<02:11,  1.17it/s] 73%|███████▎  | 417/569 [05:52<02:10,  1.17it/s] 73%|███████▎  | 418/569 [05:53<02:09,  1.17it/s] 74%|███████▎  | 419/569 [05:54<02:08,  1.17it/s] 74%|███████▍  | 420/569 [05:55<02:06,  1.17it/s] 74%|███████▍  | 421/569 [05:55<02:05,  1.18it/s] 74%|███████▍  | 422/569 [05:56<02:05,  1.17it/s] 74%|███████▍  | 423/569 [05:57<02:04,  1.17it/s] 75%|███████▍  | 424/569 [05:58<02:03,  1.18it/s] 75%|███████▍  | 425/569 [05:59<02:02,  1.18it/s] 75%|███████▍  | 426/569 [06:00<02:01,  1.17it/s] 75%|███████▌  | 427/569 [06:01<02:00,  1.17it/s] 75%|███████▌  | 428/569 [06:02<02:27,  1.05s/it] 75%|███████▌  | 429/569 [06:03<02:18,  1.01it/s] 76%|███████▌  | 430/569 [06:04<02:36,  1.13s/it] 76%|███████▌  | 431/569 [06:05<02:24,  1.04s/it] 76%|███████▌  | 432/569 [06:07<02:34,  1.13s/it] 76%|███████▌  | 433/569 [06:08<02:26,  1.08s/it] 76%|███████▋  | 434/569 [06:09<02:38,  1.18s/it] 76%|███████▋  | 435/569 [06:10<02:33,  1.14s/it] 77%|███████▋  | 436/569 [06:11<02:42,  1.22s/it] 77%|███████▋  | 437/569 [06:12<02:30,  1.14s/it] 77%|███████▋  | 438/569 [06:14<02:34,  1.18s/it] 77%|███████▋  | 439/569 [06:15<02:29,  1.15s/it] 77%|███████▋  | 440/569 [06:16<02:31,  1.18s/it] 78%|███████▊  | 441/569 [06:17<02:23,  1.12s/it] 78%|███████▊  | 442/569 [06:18<02:31,  1.19s/it] 78%|███████▊  | 443/569 [06:19<02:17,  1.09s/it] 78%|███████▊  | 444/569 [06:21<02:35,  1.24s/it] 78%|███████▊  | 445/569 [06:22<02:23,  1.15s/it] 78%|███████▊  | 446/569 [06:23<02:37,  1.28s/it] 79%|███████▊  | 447/569 [06:24<02:20,  1.15s/it] 79%|███████▊  | 448/569 [06:26<02:33,  1.27s/it] 79%|███████▉  | 449/569 [06:27<02:17,  1.14s/it] 79%|███████▉  | 450/569 [06:28<02:29,  1.26s/it] 79%|███████▉  | 451/569 [06:29<02:14,  1.14s/it] 79%|███████▉  | 452/569 [06:30<02:23,  1.23s/it] 80%|███████▉  | 453/569 [06:31<02:09,  1.12s/it] 80%|███████▉  | 454/569 [06:33<02:19,  1.21s/it] 80%|███████▉  | 455/569 [06:34<02:06,  1.11s/it] 80%|████████  | 456/569 [06:35<02:20,  1.24s/it] 80%|████████  | 457/569 [06:36<02:06,  1.13s/it] 80%|████████  | 458/569 [06:37<02:17,  1.24s/it] 81%|████████  | 459/569 [06:38<02:03,  1.13s/it] 81%|████████  | 460/569 [06:40<02:15,  1.24s/it] 81%|████████  | 461/569 [06:41<02:01,  1.12s/it] 81%|████████  | 462/569 [06:42<02:16,  1.28s/it] 81%|████████▏ | 463/569 [06:43<02:02,  1.15s/it] 82%|████████▏ | 464/569 [06:45<02:13,  1.27s/it] 82%|████████▏ | 465/569 [06:46<02:00,  1.15s/it] 82%|████████▏ | 466/569 [06:47<02:06,  1.23s/it] 82%|████████▏ | 467/569 [06:48<01:54,  1.12s/it] 82%|████████▏ | 468/569 [06:49<02:04,  1.24s/it] 82%|████████▏ | 469/569 [06:50<01:52,  1.13s/it] 83%|████████▎ | 470/569 [06:52<02:03,  1.25s/it] 83%|████████▎ | 471/569 [06:53<01:51,  1.14s/it] 83%|████████▎ | 472/569 [06:54<01:56,  1.20s/it] 83%|████████▎ | 473/569 [06:55<01:46,  1.10s/it] 83%|████████▎ | 474/569 [06:56<01:59,  1.26s/it] 83%|████████▎ | 475/569 [06:57<01:47,  1.14s/it] 84%|████████▎ | 476/569 [06:59<01:53,  1.22s/it] 84%|████████▍ | 477/569 [07:00<01:42,  1.11s/it] 84%|████████▍ | 478/569 [07:01<01:49,  1.20s/it] 84%|████████▍ | 479/569 [07:02<01:39,  1.10s/it] 84%|████████▍ | 480/569 [07:03<01:49,  1.23s/it] 85%|████████▍ | 481/569 [07:04<01:38,  1.12s/it] 85%|████████▍ | 482/569 [07:06<01:45,  1.21s/it] 85%|████████▍ | 483/569 [07:07<01:35,  1.11s/it] 85%|████████▌ | 484/569 [07:08<01:44,  1.22s/it] 85%|████████▌ | 485/569 [07:09<01:33,  1.12s/it] 85%|████████▌ | 486/569 [07:10<01:42,  1.24s/it] 86%|████████▌ | 487/569 [07:11<01:32,  1.13s/it] 86%|████████▌ | 488/569 [07:13<01:37,  1.21s/it] 86%|████████▌ | 489/569 [07:14<01:28,  1.11s/it] 86%|████████▌ | 490/569 [07:15<01:32,  1.17s/it] 86%|████████▋ | 491/569 [07:16<01:24,  1.08s/it] 86%|████████▋ | 492/569 [07:17<01:29,  1.16s/it] 87%|████████▋ | 493/569 [07:18<01:21,  1.07s/it] 87%|████████▋ | 494/569 [07:19<01:29,  1.19s/it] 87%|████████▋ | 495/569 [07:20<01:21,  1.10s/it] 87%|████████▋ | 496/569 [07:22<01:27,  1.19s/it] 87%|████████▋ | 497/569 [07:23<01:19,  1.10s/it] 88%|████████▊ | 498/569 [07:24<01:21,  1.15s/it] 88%|████████▊ | 499/569 [07:25<01:14,  1.07s/it] 88%|████████▊ | 500/569 [07:26<01:20,  1.17s/it] 88%|████████▊ | 501/569 [07:27<01:15,  1.11s/it] 88%|████████▊ | 502/569 [07:28<01:17,  1.16s/it] 88%|████████▊ | 503/569 [07:29<01:13,  1.11s/it] 89%|████████▊ | 504/569 [07:31<01:16,  1.18s/it] 89%|████████▉ | 505/569 [07:32<01:09,  1.09s/it] 89%|████████▉ | 506/569 [07:33<01:13,  1.17s/it] 89%|████████▉ | 507/569 [07:34<01:07,  1.10s/it] 89%|████████▉ | 508/569 [07:35<01:09,  1.14s/it] 89%|████████▉ | 509/569 [07:36<01:10,  1.17s/it] 90%|████████▉ | 510/569 [07:37<01:05,  1.11s/it] 90%|████████▉ | 511/569 [07:39<01:07,  1.17s/it] 90%|████████▉ | 512/569 [07:40<01:04,  1.13s/it] 90%|█████████ | 513/569 [07:41<01:09,  1.24s/it] 90%|█████████ | 514/569 [07:42<01:02,  1.13s/it] 91%|█████████ | 515/569 [07:43<01:05,  1.20s/it] 91%|█████████ | 516/569 [07:44<00:58,  1.10s/it] 91%|█████████ | 517/569 [07:46<01:03,  1.22s/it] 91%|█████████ | 518/569 [07:47<00:56,  1.12s/it] 91%|█████████ | 519/569 [07:48<01:00,  1.20s/it] 91%|█████████▏| 520/569 [07:49<00:54,  1.10s/it] 92%|█████████▏| 521/569 [07:50<00:57,  1.19s/it] 92%|█████████▏| 522/569 [07:51<00:52,  1.11s/it] 92%|█████████▏| 523/569 [07:53<00:55,  1.20s/it] 92%|█████████▏| 524/569 [07:54<00:50,  1.13s/it] 92%|█████████▏| 525/569 [07:55<00:52,  1.19s/it] 92%|█████████▏| 526/569 [07:56<00:48,  1.12s/it] 93%|█████████▎| 527/569 [07:57<00:51,  1.23s/it] 93%|█████████▎| 528/569 [07:58<00:46,  1.13s/it] 93%|█████████▎| 529/569 [08:00<00:47,  1.19s/it] 93%|█████████▎| 530/569 [08:01<00:42,  1.09s/it] 93%|█████████▎| 531/569 [08:02<00:45,  1.20s/it] 93%|█████████▎| 532/569 [08:03<00:40,  1.10s/it] 94%|█████████▎| 533/569 [08:04<00:41,  1.16s/it] 94%|█████████▍| 534/569 [08:05<00:37,  1.07s/it] 94%|█████████▍| 535/569 [08:06<00:39,  1.16s/it] 94%|█████████▍| 536/569 [08:07<00:35,  1.07s/it] 94%|█████████▍| 537/569 [08:09<00:38,  1.19s/it] 95%|█████████▍| 538/569 [08:10<00:33,  1.09s/it] 95%|█████████▍| 539/569 [08:11<00:35,  1.17s/it] 95%|█████████▍| 540/569 [08:12<00:31,  1.08s/it] 95%|█████████▌| 541/569 [08:13<00:32,  1.15s/it] 95%|█████████▌| 542/569 [08:14<00:28,  1.07s/it] 95%|█████████▌| 543/569 [08:15<00:29,  1.15s/it] 96%|█████████▌| 544/569 [08:16<00:26,  1.07s/it] 96%|█████████▌| 545/569 [08:18<00:27,  1.14s/it] 96%|█████████▌| 546/569 [08:18<00:24,  1.06s/it] 96%|█████████▌| 547/569 [08:20<00:25,  1.15s/it] 96%|█████████▋| 548/569 [08:21<00:22,  1.07s/it] 96%|█████████▋| 549/569 [08:22<00:24,  1.21s/it] 97%|█████████▋| 550/569 [08:23<00:21,  1.11s/it] 97%|█████████▋| 551/569 [08:24<00:21,  1.17s/it] 97%|█████████▋| 552/569 [08:25<00:18,  1.08s/it] 97%|█████████▋| 553/569 [08:27<00:18,  1.19s/it] 97%|█████████▋| 554/569 [08:28<00:16,  1.09s/it] 98%|█████████▊| 555/569 [08:29<00:17,  1.23s/it] 98%|█████████▊| 556/569 [08:30<00:14,  1.12s/it] 98%|█████████▊| 557/569 [08:31<00:14,  1.20s/it] 98%|█████████▊| 558/569 [08:32<00:12,  1.10s/it] 98%|█████████▊| 559/569 [08:34<00:11,  1.17s/it] 98%|█████████▊| 560/569 [08:34<00:09,  1.08s/it] 99%|█████████▊| 561/569 [08:36<00:09,  1.16s/it] 99%|█████████▉| 562/569 [08:37<00:07,  1.07s/it] 99%|█████████▉| 563/569 [08:38<00:06,  1.16s/it] 99%|█████████▉| 564/569 [08:39<00:05,  1.07s/it] 99%|█████████▉| 565/569 [08:40<00:04,  1.18s/it] 99%|█████████▉| 566/569 [08:41<00:03,  1.09s/it]100%|█████████▉| 567/569 [08:43<00:02,  1.21s/it]100%|█████████▉| 568/569 [08:44<00:01,  1.11s/it]100%|██████████| 569/569 [08:44<00:00,  1.01s/it]100%|██████████| 569/569 [08:44<00:00,  1.08it/s]
+Test complete in 10m 55s
+/kaggle/working/DenseUAV/checkpoints/vitb_lpn_b2_bs32_seed666/evaluate_gpu.py:38: DeprecationWarning: `in1d` is deprecated. Use `np.isin` instead.
+  mask = np.in1d(index, junk_index, invert=True)
+/kaggle/working/DenseUAV/checkpoints/vitb_lpn_b2_bs32_seed666/evaluate_gpu.py:43: DeprecationWarning: `in1d` is deprecated. Use `np.isin` instead.
+  mask = np.in1d(index, good_index)
+torch.Size([2331, 1536])
+torch.Size([18198, 1536])
+182
+Recall@2:91.63 Recall@1:88.29 Recall@5:97.73 Recall@10:99.01 Recall@top1:99.96 AP:79.25
+/kaggle/working/DenseUAV/checkpoints/vitb_lpn_b2_bs32_seed666/evaluateDistance.py:178: DeprecationWarning: `in1d` is deprecated. Use `np.isin` instead.
+  mask = np.in1d(index, junk_index, invert=True)
+  0%|          | 0/100 [00:00<?, ?it/s]/kaggle/working/DenseUAV/checkpoints/vitb_lpn_b2_bs32_seed666/evaluateDistance.py:54: RuntimeWarning: overflow encountered in exp
+  m2 = 1 / np.exp(distance*5e3)
+  2%|▏         | 2/100 [00:00<00:09,  9.92it/s]  3%|▎         | 3/100 [00:00<00:09,  9.88it/s]  4%|▍         | 4/100 [00:00<00:09,  9.85it/s]  5%|▌         | 5/100 [00:00<00:09,  9.66it/s]  6%|▌         | 6/100 [00:00<00:10,  9.33it/s]  7%|▋         | 7/100 [00:00<00:10,  9.05it/s]  8%|▊         | 8/100 [00:00<00:10,  8.92it/s]  9%|▉         | 9/100 [00:00<00:10,  8.76it/s] 10%|█         | 10/100 [00:01<00:10,  8.37it/s] 11%|█         | 11/100 [00:01<00:10,  8.20it/s] 12%|█▏        | 12/100 [00:01<00:10,  8.11it/s] 13%|█▎        | 13/100 [00:01<00:11,  7.87it/s] 14%|█▍        | 14/100 [00:01<00:11,  7.53it/s] 15%|█▌        | 15/100 [00:01<00:11,  7.13it/s] 16%|█▌        | 16/100 [00:01<00:12,  6.74it/s] 17%|█▋        | 17/100 [00:02<00:13,  6.35it/s] 18%|█▊        | 18/100 [00:02<00:13,  6.04it/s] 19%|█▉        | 19/100 [00:02<00:13,  5.91it/s] 20%|██        | 20/100 [00:02<00:14,  5.71it/s] 21%|██        | 21/100 [00:02<00:14,  5.61it/s] 22%|██▏       | 22/100 [00:03<00:14,  5.55it/s] 23%|██▎       | 23/100 [00:03<00:14,  5.41it/s] 24%|██▍       | 24/100 [00:03<00:14,  5.32it/s] 25%|██▌       | 25/100 [00:03<00:14,  5.21it/s] 26%|██▌       | 26/100 [00:03<00:14,  5.11it/s] 27%|██▋       | 27/100 [00:04<00:14,  5.00it/s] 28%|██▊       | 28/100 [00:04<00:14,  4.88it/s] 29%|██▉       | 29/100 [00:04<00:14,  4.77it/s] 30%|███       | 30/100 [00:04<00:14,  4.75it/s] 31%|███       | 31/100 [00:04<00:14,  4.68it/s] 32%|███▏      | 32/100 [00:05<00:14,  4.63it/s] 33%|███▎      | 33/100 [00:05<00:14,  4.55it/s] 34%|███▍      | 34/100 [00:05<00:14,  4.46it/s] 35%|███▌      | 35/100 [00:05<00:14,  4.36it/s] 36%|███▌      | 36/100 [00:06<00:15,  4.26it/s] 37%|███▋      | 37/100 [00:06<00:15,  4.19it/s] 38%|███▊      | 38/100 [00:06<00:15,  4.13it/s] 39%|███▉      | 39/100 [00:06<00:14,  4.08it/s] 40%|████      | 40/100 [00:07<00:14,  4.01it/s] 41%|████      | 41/100 [00:07<00:14,  3.98it/s] 42%|████▏     | 42/100 [00:07<00:14,  3.97it/s] 43%|████▎     | 43/100 [00:07<00:14,  3.92it/s] 44%|████▍     | 44/100 [00:08<00:14,  3.87it/s] 45%|████▌     | 45/100 [00:08<00:14,  3.78it/s] 46%|████▌     | 46/100 [00:08<00:15,  3.58it/s] 47%|████▋     | 47/100 [00:09<00:14,  3.60it/s] 48%|████▊     | 48/100 [00:09<00:14,  3.64it/s] 49%|████▉     | 49/100 [00:09<00:14,  3.64it/s] 50%|█████     | 50/100 [00:09<00:13,  3.59it/s] 51%|█████     | 51/100 [00:10<00:13,  3.59it/s] 52%|█████▏    | 52/100 [00:10<00:13,  3.57it/s] 53%|█████▎    | 53/100 [00:10<00:13,  3.54it/s] 54%|█████▍    | 54/100 [00:11<00:13,  3.50it/s] 55%|█████▌    | 55/100 [00:11<00:13,  3.44it/s] 56%|█████▌    | 56/100 [00:11<00:12,  3.40it/s] 57%|█████▋    | 57/100 [00:11<00:12,  3.36it/s] 58%|█████▊    | 58/100 [00:12<00:12,  3.33it/s] 59%|█████▉    | 59/100 [00:12<00:12,  3.31it/s] 60%|██████    | 60/100 [00:12<00:12,  3.27it/s] 61%|██████    | 61/100 [00:13<00:12,  3.20it/s] 62%|██████▏   | 62/100 [00:13<00:11,  3.17it/s] 63%|██████▎   | 63/100 [00:13<00:11,  3.13it/s] 64%|██████▍   | 64/100 [00:14<00:11,  3.11it/s] 65%|██████▌   | 65/100 [00:14<00:11,  3.09it/s] 66%|██████▌   | 66/100 [00:14<00:11,  3.04it/s] 67%|██████▋   | 67/100 [00:15<00:10,  3.01it/s] 68%|██████▊   | 68/100 [00:15<00:10,  2.99it/s] 69%|██████▉   | 69/100 [00:15<00:10,  2.96it/s] 70%|███████   | 70/100 [00:16<00:10,  2.93it/s] 71%|███████   | 71/100 [00:16<00:09,  2.92it/s] 72%|███████▏  | 72/100 [00:16<00:09,  2.90it/s] 73%|███████▎  | 73/100 [00:17<00:09,  2.88it/s] 74%|███████▍  | 74/100 [00:17<00:09,  2.77it/s] 75%|███████▌  | 75/100 [00:18<00:09,  2.67it/s] 76%|███████▌  | 76/100 [00:18<00:09,  2.66it/s] 77%|███████▋  | 77/100 [00:18<00:08,  2.58it/s] 78%|███████▊  | 78/100 [00:19<00:08,  2.60it/s] 79%|███████▉  | 79/100 [00:19<00:08,  2.61it/s] 80%|████████  | 80/100 [00:19<00:07,  2.61it/s] 81%|████████  | 81/100 [00:20<00:07,  2.61it/s] 82%|████████▏ | 82/100 [00:20<00:06,  2.58it/s] 83%|████████▎ | 83/100 [00:21<00:06,  2.51it/s] 84%|████████▍ | 84/100 [00:21<00:06,  2.50it/s] 85%|████████▌ | 85/100 [00:21<00:06,  2.48it/s] 86%|████████▌ | 86/100 [00:22<00:05,  2.48it/s] 87%|████████▋ | 87/100 [00:22<00:05,  2.48it/s] 88%|████████▊ | 88/100 [00:23<00:05,  2.37it/s] 89%|████████▉ | 89/100 [00:23<00:04,  2.38it/s] 90%|█████████ | 90/100 [00:24<00:04,  2.38it/s] 91%|█████████ | 91/100 [00:24<00:03,  2.40it/s] 92%|█████████▏| 92/100 [00:24<00:03,  2.41it/s] 93%|█████████▎| 93/100 [00:25<00:02,  2.38it/s] 94%|█████████▍| 94/100 [00:25<00:02,  2.35it/s] 95%|█████████▌| 95/100 [00:26<00:02,  2.31it/s] 96%|█████████▌| 96/100 [00:26<00:01,  2.29it/s] 97%|█████████▋| 97/100 [00:27<00:01,  2.26it/s] 98%|█████████▊| 98/100 [00:27<00:00,  2.25it/s] 99%|█████████▉| 99/100 [00:28<00:00,  2.23it/s]100%|██████████| 100/100 [00:28<00:00,  2.17it/s]100%|██████████| 100/100 [00:28<00:00,  3.50it/s]
+metric1 = 90.23%
+metric3 = 89.01%
+metric5 = 85.47%
+metric10 = 72.60%
+  0%|          | 0/100 [00:00<?, ?it/s] 12%|█▏        | 12/100 [00:00<00:00, 113.17it/s] 28%|██▊       | 28/100 [00:00<00:00, 136.29it/s] 45%|████▌     | 45/100 [00:00<00:00, 148.41it/s] 62%|██████▏   | 62/100 [00:00<00:00, 154.24it/s] 79%|███████▉  | 79/100 [00:00<00:00, 157.24it/s] 96%|█████████▌| 96/100 [00:00<00:00, 158.38it/s]100%|██████████| 100/100 [00:00<00:00, 152.71it/s]

@@ -1,0 +1,36 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "building",
+      "points": [
+        [
+          495.7727272727273,
+          154.57954545454547
+        ],
+        [
+          512.0,
+          147.54772727272723
+        ],
+        [
+          512.0,
+          215.9431818181818
+        ],
+        [
+          487.25000000000006,
+          226.73863636363637
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "000183_sat_H90.png",
+  "imageData": null,
+  "imageHeight": 512,
+  "imageWidth": 512
+}

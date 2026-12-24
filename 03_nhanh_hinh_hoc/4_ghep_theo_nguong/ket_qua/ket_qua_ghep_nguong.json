@@ -1,0 +1,147 @@
+{
+  "phuong_phap_chinh": "Hợp nhất xác suất Softmax đa độ mịn (9 lưới Lebesgue)",
+  "tham_so_softmax_da_luoi": {
+    "T1": 0.05,
+    "T2": 0.08,
+    "w_geom": 0.4
+  },
+  "TUNE_chinh": {
+    "phuong_phap": "Softmax đa lưới (TUNE)",
+    "so_truy_van": 1164,
+    "R1": 93.04,
+    "SDM1": 94.44,
+    "sua_so_voi_DBA": 25,
+    "hong_so_voi_DBA": 8,
+    "p_McNemar": 0.004551,
+    "pct_chuyen_sang_hinh_hoc": 3.01,
+    "so_chuyen": 35
+  },
+  "EVAL_chinh": {
+    "phuong_phap": "Softmax đa lưới (T1=0.05, T2=0.08, w=0.4)",
+    "so_truy_van": 1167,
+    "R1": 91.86,
+    "SDM1": 93.63,
+    "sua_so_voi_DBA": 23,
+    "hong_so_voi_DBA": 10,
+    "p_McNemar": 0.03508,
+    "pct_chuyen_sang_hinh_hoc": 3.26,
+    "so_chuyen": 38
+  },
+  "ALL_chinh": {
+    "phuong_phap": "4. Softmax đa lưới T1=0.05, T2=0.08, w=0.40 (ALL)",
+    "so_truy_van": 2331,
+    "R1": 92.45,
+    "SDM1": 94.03,
+    "sua_so_voi_DBA": 48,
+    "hong_so_voi_DBA": 18,
+    "p_McNemar": 0.0002871,
+    "pct_chuyen_sang_hinh_hoc": 3.13,
+    "so_chuyen": 73
+  },
+  "EVAL": [
+    {
+      "phuong_phap": "Chỉ DBA",
+      "so_truy_van": 1167,
+      "R1": 90.75,
+      "SDM1": 92.48,
+      "sua_so_voi_DBA": 0,
+      "hong_so_voi_DBA": 0,
+      "p_McNemar": 1.0
+    },
+    {
+      "phuong_phap": "Softmax đa lưới (T1=0.05, T2=0.08, w=0.4)",
+      "so_truy_van": 1167,
+      "R1": 91.86,
+      "SDM1": 93.63,
+      "sua_so_voi_DBA": 23,
+      "hong_so_voi_DBA": 10,
+      "p_McNemar": 0.03508,
+      "pct_chuyen_sang_hinh_hoc": 3.26,
+      "so_chuyen": 38
+    }
+  ],
+  "tau": 0.029,
+  "luoi_hinh_hoc": "mean_9_luoi (3..5 x 8..32)",
+  "seed_chia": 0,
+  "so_vi_tri_TUNE": 388,
+  "so_anh_TUNE": 1164,
+  "so_anh_EVAL": 1167,
+  "doi_chung": {
+    "nguong_don": {
+      "tau": 0.029,
+      "EVAL": {
+        "phuong_phap": "1. Ngưỡng đơn τ=0.029 (EVAL)",
+        "so_truy_van": 1167,
+        "R1": 91.52,
+        "SDM1": 93.2,
+        "sua_so_voi_DBA": 22,
+        "hong_so_voi_DBA": 13,
+        "p_McNemar": 0.1755,
+        "pct_chuyen_sang_hinh_hoc": 8.4,
+        "so_chuyen": 98
+      },
+      "ALL": {
+        "phuong_phap": "1. Ngưỡng đơn τ=0.029 (ALL)",
+        "so_truy_van": 2331,
+        "R1": 92.06,
+        "SDM1": 93.53,
+        "sua_so_voi_DBA": 51,
+        "hong_so_voi_DBA": 30,
+        "p_McNemar": 0.02565,
+        "pct_chuyen_sang_hinh_hoc": 8.67,
+        "so_chuyen": 202
+      }
+    },
+    "cong_diem_tuyen_tinh": {
+      "alpha": 0.295,
+      "EVAL": {
+        "phuong_phap": "2. Cộng điểm α=0.295 (EVAL)",
+        "so_truy_van": 1167,
+        "R1": 91.69,
+        "SDM1": 93.51,
+        "sua_so_voi_DBA": 25,
+        "hong_so_voi_DBA": 14,
+        "p_McNemar": 0.1081,
+        "pct_chuyen_sang_hinh_hoc": 3.77,
+        "so_chuyen": 44
+      },
+      "ALL": {
+        "phuong_phap": "2. Cộng điểm α=0.295 (ALL)",
+        "so_truy_van": 2331,
+        "R1": 92.36,
+        "SDM1": 93.97,
+        "sua_so_voi_DBA": 53,
+        "hong_so_voi_DBA": 25,
+        "p_McNemar": 0.002031,
+        "pct_chuyen_sang_hinh_hoc": 3.69,
+        "so_chuyen": 86
+      }
+    },
+    "hai_nguong": {
+      "tau_dba": 0.03,
+      "tau_geom": 0.0,
+      "EVAL": {
+        "phuong_phap": "3. Hai ngưỡng td=0.03, tg=0.00 (EVAL)",
+        "so_truy_van": 1167,
+        "R1": 91.52,
+        "SDM1": 93.19,
+        "sua_so_voi_DBA": 15,
+        "hong_so_voi_DBA": 6,
+        "p_McNemar": 0.07835,
+        "pct_chuyen_sang_hinh_hoc": 1.97,
+        "so_chuyen": 23
+      },
+      "ALL": {
+        "phuong_phap": "3. Hai ngưỡng td=0.03, tg=0.00 (ALL)",
+        "so_truy_van": 2331,
+        "R1": 92.15,
+        "SDM1": 93.64,
+        "sua_so_voi_DBA": 35,
+        "hong_so_voi_DBA": 12,
+        "p_McNemar": 0.001089,
+        "pct_chuyen_sang_hinh_hoc": 2.15,
+        "so_chuyen": 50
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "building",
+      "points": [
+        [
+          84.45783132530121,
+          9.277108433734995
+        ],
+        [
+          142.28915662650604,
+          56.265060240963905
+        ],
+        [
+          351.9277108433735,
+          64.69879518072294
+        ],
+        [
+          309.7590361445783,
+          5.662650602409694
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "000191_uav_H90.jpg",
+  "imageData": null,
+  "imageHeight": 1080,
+  "imageWidth": 1440
+}

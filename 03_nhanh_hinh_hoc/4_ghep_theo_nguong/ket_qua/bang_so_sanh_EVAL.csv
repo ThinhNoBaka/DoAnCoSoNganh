@@ -1,0 +1,3 @@
+﻿phuong_phap,so_truy_van,R1,SDM1,sua_so_voi_DBA,hong_so_voi_DBA,p_McNemar,pct_chuyen_sang_hinh_hoc,so_chuyen
+Chỉ DBA,1167,90.75,92.48,0,0,1.0,,
+"Softmax đa lưới (T1=0.05, T2=0.08, w=0.4)",1167,91.86,93.63,23,10,0.03508,3.26,38

@@ -1,0 +1,207 @@
+{
+  "version": "v3_reverse_distill",
+  "history": [
+    {
+      "epoch": 0,
+      "satellite": {
+        "iou": 0.3037899754133163,
+        "precision": 0.3039895581849249,
+        "recall": 0.9978434806035442
+      },
+      "uav": {
+        "iou": 0.3195865568436802,
+        "precision": 0.321974277513522,
+        "recall": 0.9773216548561234
+      },
+      "mean_iou": 0.31168826612849826
+    },
+    {
+      "epoch": 1,
+      "satellite": {
+        "iou": 0.8039301137714989,
+        "precision": 0.8988354817097022,
+        "recall": 0.8839086984713755
+      },
+      "uav": {
+        "iou": 0.6512908341181127,
+        "precision": 0.7199568786375988,
+        "recall": 0.8722652274666305
+      },
+      "mean_iou": 0.7276104739448058
+    },
+    {
+      "epoch": 2,
+      "satellite": {
+        "iou": 0.793069373273445,
+        "precision": 0.921456623452271,
+        "recall": 0.850567633285925
+      },
+      "uav": {
+        "iou": 0.6317291431841183,
+        "precision": 0.7644794770386008,
+        "recall": 0.7843892105237904
+      },
+      "mean_iou": 0.7123992582287817
+    },
+    {
+      "epoch": 3,
+      "satellite": {
+        "iou": 0.8293634570834265,
+        "precision": 0.8945209866810323,
+        "recall": 0.9192636233757916
+      },
+      "uav": {
+        "iou": 0.6166062127088293,
+        "precision": 0.6928442737446452,
+        "recall": 0.8485687970428173
+      },
+      "mean_iou": 0.7229848348961279
+    },
+    {
+      "epoch": 4,
+      "satellite": {
+        "iou": 0.8075082212998757,
+        "precision": 0.9057009159440339,
+        "recall": 0.8816318908667479
+      },
+      "uav": {
+        "iou": 0.5376549611909223,
+        "precision": 0.6532379354127882,
+        "recall": 0.7523927260397231
+      },
+      "mean_iou": 0.672581591245399
+    },
+    {
+      "epoch": 5,
+      "satellite": {
+        "iou": 0.7997338428014301,
+        "precision": 0.9161199846765158,
+        "recall": 0.8629200329454322
+      },
+      "uav": {
+        "iou": 0.5975696137717883,
+        "precision": 0.7058605938932427,
+        "recall": 0.7957127887916596
+      },
+      "mean_iou": 0.6986517282866092
+    },
+    {
+      "epoch": 6,
+      "satellite": {
+        "iou": 0.8080176449337871,
+        "precision": 0.9254829199207792,
+        "recall": 0.8642446519185802
+      },
+      "uav": {
+        "iou": 0.5741006433225384,
+        "precision": 0.7010993006892796,
+        "recall": 0.7601537198527258
+      },
+      "mean_iou": 0.6910591441281628
+    },
+    {
+      "epoch": 7,
+      "satellite": {
+        "iou": 0.8233873485648705,
+        "precision": 0.9140523420059231,
+        "recall": 0.8924858295622248
+      },
+      "uav": {
+        "iou": 0.5985493437813139,
+        "precision": 0.7129469079233032,
+        "recall": 0.7885956169609363
+      },
+      "mean_iou": 0.7109683461730922
+    },
+    {
+      "epoch": 8,
+      "satellite": {
+        "iou": 0.8194559451327801,
+        "precision": 0.9026981520155609,
+        "recall": 0.8988506788256632
+      },
+      "uav": {
+        "iou": 0.6070437344796472,
+        "precision": 0.7097583337814407,
+        "recall": 0.807495170906718
+      },
+      "mean_iou": 0.7132498398062137
+    },
+    {
+      "epoch": 9,
+      "satellite": {
+        "iou": 0.8233533886658633,
+        "precision": 0.9134281237931905,
+        "recall": 0.8930417914483657
+      },
+      "uav": {
+        "iou": 0.6050997727975996,
+        "precision": 0.7099612361310479,
+        "recall": 0.8037988067444165
+      },
+      "mean_iou": 0.7142265807317314
+    },
+    {
+      "epoch": 10,
+      "satellite": {
+        "iou": 0.8242400111738039,
+        "precision": 0.9113293590738545,
+        "recall": 0.8961049490748649
+      },
+      "uav": {
+        "iou": 0.6064567895508536,
+        "precision": 0.7073085630413158,
+        "recall": 0.8096431863287421
+      },
+      "mean_iou": 0.7153484003623287
+    }
+  ],
+  "best_mean_iou": 0.7276104739448058,
+  "teacher": {
+    "model": "tomascanivari/mask2former-swin-large-coco-instance-finetuned-buildings",
+    "processor": "facebook/mask2former-swin-large-coco-instance",
+    "threshold": 0.5,
+    "mask_threshold": 0.5,
+    "building_label_id": 0
+  },
+  "student_base": {
+    "repo": "wu-pr-gw/segformer-b2-finetuned-with-LoveDA",
+    "building_class_id": 2,
+    "bg_class_ids": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "geometry": {
+    "latitude": 30.32,
+    "uav_m_per_px": {
+      "80": 0.0717,
+      "90": 0.0831,
+      "100": 0.091
+    },
+    "min_score": 0.2
+  },
+  "args": {
+    "cmd": "student",
+    "data_root": "/kaggle/input/datasets/netvoych1k/denseuav/DenseUAV",
+    "labels": "/kaggle/input/datasets/sangthinh/labels/labels.csv",
+    "satmasks": "/kaggle/temp/e1d_v3/sat_teacher_masks",
+    "uavlabels": "/kaggle/temp/e1d_v3/uav_proj_labels",
+    "out": "/kaggle/working/output",
+    "epochs": 10,
+    "batch_size": 8,
+    "lr": 6e-05,
+    "building_weight": 1.0,
+    "dice_weight": 0.5,
+    "workers": 2,
+    "seed": 42,
+    "no_fp16": false
+  },
+  "train_images": 7776,
+  "val_images": 1377,
+  "seconds": 4920.2
+}

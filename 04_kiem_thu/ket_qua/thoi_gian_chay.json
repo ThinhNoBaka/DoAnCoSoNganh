@@ -1,0 +1,65 @@
+{
+ "1_embedding_ms": {
+  "trung_binh": 79.3,
+  "P95": 83.8
+ },
+ "2_tim_kiem_ms": {
+  "trung_binh": 0.9,
+  "P95": 1.6
+ },
+ "3_mask_UAV_ms": {
+  "trung_binh": 36.2,
+  "P95": 141.0
+ },
+ "4_W_UAV_ms": {
+  "trung_binh": 3.5,
+  "P95": 15.2
+ },
+ "5_W_ve_tinh_va_so_khop_ms": {
+  "trung_binh": 196.5,
+  "P95": 1007.8
+ },
+ "tong_ms": {
+  "trung_binh": 316.3,
+  "P95": 1237.2
+ },
+ "so_anh": 200,
+ "so_anh_chay_du_2_nhanh": 52,
+ "ti_le_chay_hinh_hoc_pct": 26.0,
+ "chi_tiet_nhom_chay_du_2_nhanh": {
+  "1_embedding_ms": {
+   "trung_binh": 78.5,
+   "P95": 82.1
+  },
+  "2_tim_kiem_ms": {
+   "trung_binh": 0.8,
+   "P95": 1.1
+  },
+  "3_mask_UAV_ms": {
+   "trung_binh": 139.3,
+   "P95": 143.5
+  },
+  "4_W_UAV_ms": {
+   "trung_binh": 13.3,
+   "P95": 17.0
+  },
+  "5_W_ve_tinh_va_so_khop_ms": {
+   "trung_binh": 755.7,
+   "P95": 1838.6
+  },
+  "tong_ms": {
+   "trung_binh": 987.5,
+   "P95": 2076.1
+  }
+ },
+ "mo_hinh": "ViT-B-224 (LPN) + DBA + SegFormer-B2 + Lebesgue 9 lưới + Softmax đa lưới",
+ "tham_so": {
+  "R_m": 8.5368,
+  "T1": 0.05,
+  "T2": 0.08,
+  "w_geom": 0.4
+ },
+ "thiet_bi": "cuda GeForce GTX 1650 with Max-Q Design",
+ "bo_nho_GPU_lon_nhat_MB": 897.0,
+ "nap_kho_s": 60.4
+}

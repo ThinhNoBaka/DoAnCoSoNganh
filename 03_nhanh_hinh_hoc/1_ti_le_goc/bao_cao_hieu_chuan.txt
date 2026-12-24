@@ -1,0 +1,19 @@
+DATA = /kaggle/input/datasets/netvoych1k/denseuav/DenseUAV | 2256 vị trí vệ tinh train, 2256 vị trí UAV train có GPS | độ cao [80, 90, 100] | vĩ độ trung bình 30.3188
+
+=== 1. ẢNH VỆ TINH ===
+Công thức zoom 20 tại vĩ độ 30.3188: 0.12887 m/px (ảnh không bị thu nhỏ)
+H80: ảnh 512 px | công thức 0.16109 (cắt 640 px thu về 512 px) | SIFT 0.16073 (n=150, IQR 0.6%) | lệch 0.22% -> CHỐT 0.16109 m/px (công thức zoom 20)
+H90: ảnh 512 px | công thức 0.19331 (cắt 768 px thu về 512 px) | SIFT 0.19198 (n=150, IQR 2.8%) | lệch 0.69% -> CHỐT 0.19331 m/px (công thức zoom 20)
+H100: ảnh 512 px | công thức 0.22553 (cắt 896 px thu về 512 px) | SIFT 0.22414 (n=150, IQR 2.8%) | lệch 0.62% -> CHỐT 0.22553 m/px (công thức zoom 20)
+
+=== 2. ẢNH UAV (m/px) và 3. GÓC XOAY ===
+H80: ảnh gốc cạnh dài 1440 px | SIFT trung vị 0.07158 m/px (n=150 cặp, IQR 4.3%) -> CHỐT 0.07158 m/px
+     góc xoay UAV về Bắc (độ, ngược chiều kim đồng hồ): [-85.5, 95.0] | 100% số đo nằm trong ±15° quanh các đỉnh
+H90: ảnh gốc cạnh dài 1440 px | SIFT trung vị 0.08167 m/px (n=150 cặp, IQR 3.0%) -> CHỐT 0.08167 m/px
+     góc xoay UAV về Bắc (độ, ngược chiều kim đồng hồ): [-85.6, 95.4] | 100% số đo nằm trong ±15° quanh các đỉnh
+H100: ảnh gốc cạnh dài 1440 px | SIFT trung vị 0.08949 m/px (n=150 cặp, IQR 4.9%) -> CHỐT 0.08949 m/px
+     góc xoay UAV về Bắc (độ, ngược chiều kim đồng hồ): [-85.7, 95.2] | 100% số đo nằm trong ±15° quanh các đỉnh
+
+Kiểm tra nội tại: tỉ số m/px giữa các độ cao so với tỉ số độ cao bay
+  H90/H80: đo 1.141 | độ cao 1.125
+  H100/H80: đo 1.250 | độ cao 1.250
