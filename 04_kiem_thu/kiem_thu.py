@@ -1,6 +1,5 @@
-# Thư viện hàm của bộ kiểm thử: đọc dữ liệu, tính chỉ số, dựng lại mạng ViT-S, các phép biến đổi ảnh.
-# File này chỉ chứa hàm và hằng số. Các bước chạy nằm trong kiem_thu_hai_nhanh.ipynb
-# và dinh_vi_mot_anh.ipynb cùng thư mục.
+# Thư viện hàm dùng chung cho bộ kiểm thử: đọc dữ liệu, tính chỉ số và các phép biến đổi ảnh.
+# Các bước chạy nằm trong chay_nhom3_vitb.py và dinh_vi_mot_anh.ipynb cùng thư mục.
 from __future__ import annotations
 
 import csv

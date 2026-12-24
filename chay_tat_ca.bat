@@ -39,6 +39,6 @@ exit /b 0
 
 :loi
 echo.
-echo Co loi, da dung lai. Nhan Claude de xem file %LOG%.
+echo Co loi, da dung lai. Xem chi tiet trong file %LOG%.
 pause
 exit /b 1

@@ -3,7 +3,7 @@
 Notebook: `03_nhanh_hinh_hoc/4_ghep_theo_nguong/ghep_theo_nguong.ipynb`
 
 ## Đầu vào cần có sẵn
-- `02_nhanh_hoc_sau/ket_qua/pytorch_result_1.mat` (đặc trưng ViT-S, lấy Top-5 DBA và cosine)
+- `02_nhanh_hoc_sau/ket_qua/pytorch_result_1.mat` (đặc trưng ViT-B, lấy Top-5 DBA và cosine)
 - `03_nhanh_hinh_hoc/3_descriptor/ket_qua/D_khoang_cach.npy` và `cau_hinh_chinh.json` (9 lưới tinh chỉnh Lebesgue từ `descriptor_kaggle.ipynb`)
 - `01_du_lieu/DATASET/Dense_GPS_ALL.txt`
 
@@ -22,6 +22,6 @@ Mở `ghep_theo_nguong.ipynb` bằng kernel `.venv` rồi bấm **Run All**, ho�
 | `quet_w_softmax_tren_TUNE.csv` | Đường cong R@1 theo trọng số nhánh hình học `w` trên TUNE |
 | `duong_R1_theo_w_va_tau_TUNE.png` | Biểu đồ chọn trọng số `w` (Softmax đa lưới) và ngưỡng `τ` (đối chứng) trên TUNE |
 | `bang_so_sanh_EVAL.csv` | Bảng kết quả chính trên tập EVAL độc lập (`Chỉ DBA` vs `Softmax đa lưới`) |
-| `bang_so_sanh_mo_rong.csv` | Bảng đối chứng đầy đủ cả 4 phương pháp kết hợp trên EVAL và Toàn tập (2,331 ảnh) |
+| `bang_so_sanh_mo_rong.csv` | Bảng đối chứng đầy đủ cả 4 phương pháp kết hợp trên EVAL và Toàn tập (2.331 ảnh) |
 | `ket_qua_ghep_nguong.json` | Tổng hợp toàn bộ tham số tối ưu, R@1, SDM@1, số ảnh sửa/hỏng và kiểm định McNemar |
 | `tung_anh_EVAL.csv` | Chi tiết điểm cosine, khoảng cách đa lưới, xác suất hậu nghiệm và quyết định cho từng ảnh EVAL |

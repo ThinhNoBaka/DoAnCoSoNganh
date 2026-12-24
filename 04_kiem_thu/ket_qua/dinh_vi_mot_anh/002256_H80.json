@@ -102,12 +102,12 @@
   }
  ],
  "thoi_gian_ms": {
-  "1_embedding_ms": 19296.2,
-  "2_tim_kiem_ms": 11.1,
-  "3_mask_UAV_ms": 1059.7,
-  "4_W_UAV_ms": 482.2,
-  "5_W_ve_tinh_va_so_khop_ms": 944.0,
-  "tong_ms": 21793.2
+  "1_embedding_ms": 8347.2,
+  "2_tim_kiem_ms": 5.9,
+  "3_mask_UAV_ms": 503.6,
+  "4_W_UAV_ms": 359.5,
+  "5_so_khop_ms": 462.9,
+  "tong_ms": 9679.1
  },
  "cos_embedding_voi_file_mat": 1.0
 }
