@@ -1,6 +1,4 @@
-# Thư viện cho các notebook chạy trên máy (cùng phiên bản với môi trường đã chạy ra kết quả trong báo cáo).
-# torch 2.7.1 và torchvision 0.22.1 cài riêng trong tao_moi_truong.bat vì cần bản cu118.
-# torchvision bắt buộc: transformers 5.20 cần nó để nạp bộ tiền xử lý ảnh của SegFormer.
+
 numpy==2.2.6
 scipy==1.15.3
 matplotlib==3.10.9
