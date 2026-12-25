@@ -1,5 +1,3 @@
-# Hướng dẫn chạy: Kết hợp hai nhánh bằng Hợp nhất xác suất Softmax đa độ mịn
-
 Notebook: `03_nhanh_hinh_hoc/4_ghep_theo_nguong/ghep_theo_nguong.ipynb`
 
 ## Đầu vào cần có sẵn
@@ -7,7 +5,6 @@ Notebook: `03_nhanh_hinh_hoc/4_ghep_theo_nguong/ghep_theo_nguong.ipynb`
 - `03_nhanh_hinh_hoc/3_descriptor/ket_qua/D_khoang_cach.npy` và `cau_hinh_chinh.json` (9 lưới tinh chỉnh Lebesgue từ `descriptor_kaggle.ipynb`)
 - `01_du_lieu/DATASET/Dense_GPS_ALL.txt`
 
-Không cần GPU, thời gian chạy khoảng 15 giây.
 
 ## Cách chạy lại
 Mở `ghep_theo_nguong.ipynb` bằng kernel `.venv` rồi bấm **Run All**, hoặc chạy lệnh:
